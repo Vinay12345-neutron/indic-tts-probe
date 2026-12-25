@@ -1,0 +1,8 @@
+# Second listener: Whisper turbo on an NVIDIA GPU
+-r requirements.txt
+faster-whisper==1.2.1
+# faster-whisper 1.2.1 fails with PyAV 19
+av==16.1.0
+ctranslate2==4.9.4
+nvidia-cublas-cu12==12.9.2.10
+nvidia-cudnn-cu12==9.29.0.40

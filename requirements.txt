@@ -1,0 +1,4 @@
+# Core tool: generating, Saaras, Prism, scoring and audio checks
+sarvamai>=0.1.50
+python-dotenv>=1.0
+numpy>=2.0
