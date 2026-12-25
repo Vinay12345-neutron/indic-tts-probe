@@ -1,0 +1,23 @@
+# Secrets and private working files
+.env
+/private/
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+*.pdf
+
+# Python
+.venv*/
+__pycache__/
+
+# Generated data
+/raw_results/
+/audio/
+/cache/
+*.wav
+*.mp3
+*.opus
+
+# Approved public clips only
+!/site/audio/*.mp3
+!/site/audio/*.opus
