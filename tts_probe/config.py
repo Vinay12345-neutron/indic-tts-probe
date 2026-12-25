@@ -1,0 +1,39 @@
+"""Model aliases, voices, prices and paths. Private values come from .env, never from here."""
+import os
+import sys
+from pathlib import Path
+
+from dotenv import load_dotenv
+
+ROOT = Path(__file__).resolve().parent.parent
+AUDIO = ROOT / "audio"
+RESULTS = ROOT / "raw_results"
+EQUIVALENTS = ROOT / "data" / "equivalents.json"
+TAGS_FILE = ROOT / "private" / "tags.json"  # optional; only needed for tagged prompts
+
+load_dotenv(ROOT / ".env")
+
+MODELS = {"flash": "bulbul:v4-flash"}
+if (os.getenv("LATEST_TTS_MODEL") or "").strip():
+    MODELS["latest"] = os.environ["LATEST_TTS_MODEL"].strip()
+
+VOICES = {"hi-IN": "aparna_hi_customer", "en-IN": "aparna_en_companion"}
+SAMPLE_RATE = 24000
+MAX_CHARS = 500  # including tags
+# Sarvam's published Flash examples turn preprocessing on.
+EXTRA_SETTINGS = {"flash": {"enable_preprocessing": True}}
+
+# Rupees. The price of the latest model is not known, so it is always shown as an assumption.
+FLASH_PER_1K_CHARS = 2.00
+SAARAS_PER_MINUTE = 0.49
+PRISM_PER_1M_TOKENS = 4.00
+ASSUMED_LATEST_PER_1K_CHARS = 3.00
+
+
+def client():
+    from sarvamai import SarvamAI
+
+    key = (os.getenv("SARVAM_API_KEY") or "").strip()
+    if not key:
+        sys.exit("SARVAM_API_KEY is empty. Copy .env.example to .env and add your key.")
+    return SarvamAI(api_subscription_key=key, timeout=90)
