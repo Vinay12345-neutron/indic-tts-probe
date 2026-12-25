@@ -1,0 +1,8 @@
+#!/bin/sh
+# Enable once per clone: git config core.hooksPath .githooks
+root=$(git rev-parse --show-toplevel) || exit 1
+for py in "$root/.venv/Scripts/python.exe" "$root/.venv/bin/python"; do
+  [ -x "$py" ] && exec "$py" "$root/scripts/check_private.py"
+done
+echo "BLOCKED: no .venv Python found to run the privacy check." >&2
+exit 1
