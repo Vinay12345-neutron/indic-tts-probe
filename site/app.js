@@ -93,5 +93,6 @@ function start({ clips, emotions }) {
 // Only one clip plays at a time.
 document.addEventListener("play", e => document.querySelectorAll("audio").forEach(a => a !== e.target && a.pause()), true);
 
-fetch("results.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(start)
+// Loaded with the same version as this script, so an old cached copy is never mixed in.
+fetch("results.json" + new URL(document.currentScript.src).search).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(start)
   .catch(() => { document.getElementById("summary").textContent = "The results could not be loaded. Please refresh the page."; });
