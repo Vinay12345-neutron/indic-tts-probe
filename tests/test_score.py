@@ -1,6 +1,6 @@
 import unittest
 
-from tts_probe import prompts, score
+from tts_probe import draft, prompts, score
 
 SOURCE = "आपका order 2 दिन में deliver हो जाएगा।"
 FAKE_TAGS = {"emotion": ["wink"], "sound": ["BEEP"]}
@@ -42,6 +42,10 @@ class Scoring(unittest.TestCase):
         self.assertNotEqual(score.basic_tokens("बड़ा"), score.basic_tokens("बडा"))
         self.assertEqual(score.basic_tokens("ज़रूर"), score.basic_tokens("ज\u093cरूर"))
 
+    def test_differences(self):
+        result = self.check("आपका ऑर्डर तीन दिन में deliver हो")
+        self.assertEqual(score.differences(result), [("2", "तीन"), ("जाएगा", "")])
+
     def test_attribution(self):
         self.assertEqual(score.attribute(True, True), "pass")
         self.assertEqual(score.attribute(False, False), "suspected TTS error")
@@ -69,6 +73,14 @@ class Tags(unittest.TestCase):
         self.assertEqual([(c["model"], c["version"], c["text"]) for c in plan],
                          [("latest", "tagged", "<wink>Hi")] * 2 + [("latest", "untagged", "Hi")] * 2)
         self.assertEqual(prompts.clips([self.prompt()], ["flash"], 1, FAKE_TAGS), [])
+
+
+class Drafts(unittest.TestCase):
+    def test_parse_keeps_only_usable_sentences(self):
+        reply = 'Here: ["Train 5:30 बजे आएगी।", "old", "Train  5:30 बजे आएगी।", "<b>x</b>", 3, ""]'
+        self.assertEqual(draft.parse(reply, "old"), ["Train 5:30 बजे आएगी।"])
+        self.assertEqual(draft.parse("sorry", "old"), [])
+        self.assertEqual(draft.parse("[broken", "old"), [])
 
 
 if __name__ == "__main__":

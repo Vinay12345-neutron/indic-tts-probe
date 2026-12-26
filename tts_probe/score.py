@@ -1,4 +1,5 @@
 """Word scoring: normalise, apply reviewed equivalents and spoken checks, then WER and CER."""
+import difflib
 import itertools
 import json
 import re
@@ -97,6 +98,15 @@ def score(source, transcript, checks, table):
         "expected": " ".join(want),
         "heard": " ".join(heard),
     }
+
+
+def differences(result):
+    """List the words that differ, as (expected, heard) pairs."""
+    want, heard = result["expected"].split(), result["heard"].split()
+    steps = difflib.SequenceMatcher(None, want, heard, autojunk=False).get_opcodes()
+    return [(" ".join(want[a:b]), " ".join(heard[c:d]))
+            for kind, a, b, c, d in steps
+            if kind != "equal" and "".join(want[a:b]) != "".join(heard[c:d])]
 
 
 def attribute(saaras_match, whisper_match):

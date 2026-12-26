@@ -74,7 +74,8 @@ def clips(prompts, models, takes, tags):
             if model not in models:
                 continue
             versions = [("tagged", p["text"])] if p["tag"] else []
-            versions.append(("untagged", plain))
+            if p.get("untagged", True):
+                versions.append(("untagged", plain))
             for version, text in versions:
                 for take in range(1, takes + 1):
                     plan.append({"prompt": p, "model": model, "version": version,

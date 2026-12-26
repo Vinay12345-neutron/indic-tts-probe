@@ -2,6 +2,7 @@
 import base64
 import hashlib
 import json
+import random
 import time
 from datetime import datetime, timezone
 from importlib.metadata import version
@@ -45,7 +46,7 @@ def write_json(path, data):
     temporary.replace(path)
 
 
-def with_retries(call, attempts=4):
+def with_retries(call, attempts=8):
     from sarvamai.core.api_error import ApiError
 
     for attempt in range(1, attempts + 1):
@@ -56,9 +57,11 @@ def with_retries(call, attempts=4):
                 raise
             headers = {k.lower(): v for k, v in (error.headers or {}).items()}
             try:
-                wait = float(headers["retry-after"])
+                asked = float(headers["retry-after"])
             except (KeyError, ValueError):
-                wait = 2 ** attempt
+                asked = 0
+            # Back off further each time, with jitter so parallel calls do not retry together.
+            wait = max(asked, 2 ** attempt) + random.random()
             print(f"  status {error.status_code}; retrying in {min(wait, 60):.0f} s", flush=True)
             time.sleep(min(wait, 60))
 

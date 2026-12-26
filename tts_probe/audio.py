@@ -39,3 +39,43 @@ def measure(samples, rate, text):
         "loud cut-off at the end": result["end_level"] > 0.25,
     }
     return result | {"flags": [name for name, bad in checks.items() if bad]}
+
+
+def features(samples, rate, text):
+    """Pitch, loudness, speaking rate, voiced share and high-frequency share of one clip."""
+    size, step = int(rate * 0.04), int(rate * 0.01)
+    if len(samples) < size:
+        return None
+    frames = np.lib.stride_tricks.sliding_window_view(samples, size)[::step]
+    rms = np.sqrt((frames ** 2).mean(axis=1))
+    speech = frames[rms > rms.max() * 0.05] * np.hanning(size)
+    spectrum = np.abs(np.fft.rfft(speech, 2 * size)) ** 2
+    correlation = np.fft.irfft(spectrum)[:, :size]
+    window = np.fft.irfft(np.abs(np.fft.rfft(np.hanning(size), 2 * size)) ** 2)[:size]
+    low, high = int(rate / 450), int(rate / 70)
+    normal = correlation[:, low:high] / correlation[:, :1] / (window[low:high] / window[0])
+    voiced = normal.max(axis=1) > 0.6
+    # The true period and its multiples score alike, so take the shortest strong one.
+    first = (normal >= 0.9 * normal.max(axis=1, keepdims=True)).argmax(axis=1)[voiced]
+    lags = np.arange(low, high)
+    near = (lags >= low + first[:, None]) & (lags <= 1.15 * (low + first[:, None]))
+    pitch = rate / lags[np.where(near, normal[voiced], -np.inf).argmax(axis=1)]
+    frequency = np.fft.rfftfreq(2 * size, 1 / rate)
+    letters = sum(c.isalnum() for c in text)
+    return {
+        "pitch_hz": round(float(np.median(pitch)), 1) if voiced.any() else None,
+        "loudness_db": round(float(20 * np.log10(np.sqrt((speech ** 2).mean()) + 1e-9)), 1),
+        "letters_per_s": round(letters / (len(speech) * step / rate), 1),
+        "voiced_share": round(float(voiced.mean()), 3),
+        "high_share": round(float(spectrum[:, frequency > 2000].sum() / spectrum.sum()), 3),
+    }
+
+
+def compare(tagged, untagged):
+    """How a tagged clip differs from its untagged twin. Supports an ear check; proves nothing."""
+    change = {k: round(tagged[k] - untagged[k], 3)
+              for k in ("loudness_db", "letters_per_s", "voiced_share", "high_share")}
+    if tagged["pitch_hz"] and untagged["pitch_hz"]:
+        change["pitch_semitones"] = round(
+            float(12 * np.log2(tagged["pitch_hz"] / untagged["pitch_hz"])), 1)
+    return change
