@@ -11,9 +11,9 @@ clip, playable, with what each listener heard.
 **Status: day 2.** 40 pronunciation prompts in Hindi, Indian English and Hinglish, plus a small check
 of nine more Indian languages. More listening, the findings and a video are still to come.
 
-**First finding (Bulbul v4 Flash).** Clock times with minutes are reworded and lose a small word.
-"7:45 बजे" is spoken as "सात बजकर पैंतालीस मिनट", which should be followed by "पर" in these sentences.
-The meaning stays clear, so this is a minor grammar slip, but a consistent one: it was confirmed by ear
+**First finding (Bulbul v4 Flash).** Clock times with minutes are reworded, but the new form is
+unfinished. "7:45 बजे" is spoken as "सात बजकर पैंतालीस मिनट", a form that needs "पर" after it in these
+sentences, and the voice does not add it. The meaning stays clear, so this is a minor grammar slip, but a consistent one: it was confirmed by ear
 in 10 of 10 sentences with minutes. Both times on the hour, such as "9:00 बजे", were read as written.
 Three other clips that both listeners flagged sounded correct to a person, which is why the ear check
 has the final say.
