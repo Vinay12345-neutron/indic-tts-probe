@@ -5,7 +5,7 @@ const el = (tag, props = {}, ...children) => {
   return node;
 };
 const RESULT = {
-  confirmed: ["Mistake confirmed by ear", "bad"],
+  confirmed: ["Problem confirmed by ear", "bad"],
   heard_ok: ["Correct by ear", "ok"],
   pass: ["Pass", "ok"],
   one: ["One listener differs, not yet heard", "maybe"],

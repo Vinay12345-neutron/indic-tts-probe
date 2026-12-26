@@ -1,7 +1,21 @@
 {
-  "pron_hing_num_01": {"correct": false, "note": "\"6:30 बजे होगी\" is read as \"छह बजकर तीस मिनट होगी\". The meaning is the same, but the word \"बजे\" is gone."},
+  "pron_hing_num_01": {"correct": false, "note": "\"6:30 बजे\" is read as \"छह बजकर तीस मिनट\". That is a normal way to say the time, but here it needs \"पर\" after it, and \"पर\" is missing. The meaning is still clear."},
   "pron_en_num_01": {"correct": true},
   "pron_hing_mix_01": {"correct": true},
   "pron_en_name_01": {"correct": true},
-  "pron_hi_acr_01": {"correct": true}
+  "pron_hi_acr_01": {"correct": true},
+  "follow_time_10": {"correct": false, "note": "\"6:15 बजे\" is read as \"छह बजकर पंद्रह मिनट\". That is a normal way to say the time, but here it needs \"पर\" after it, and \"पर\" is missing. The meaning is still clear."},
+  "pron_hi_name_07": {"correct": true},
+  "pron_hi_name_06": {"correct": true},
+  "follow_time_07": {"correct": true},
+  "follow_time_09": {"correct": false, "note": "\"4:40 बजे\" is read as \"चार बजकर चालीस मिनट\". That is a normal way to say the time, but here it needs \"पर\" after it, and \"पर\" is missing. The meaning is still clear."},
+  "follow_time_04": {"correct": false, "note": "\"3:20 बजे\" is read as \"तीन बजकर बीस मिनट\". That is a normal way to say the time, but here it needs \"पर\" after it, and \"पर\" is missing. The meaning is still clear."},
+  "follow_time_01": {"correct": false, "note": "\"8:15 बजे\" is read as \"आठ बजकर पंद्रह मिनट\". That is a normal way to say the time, but here it needs \"पर\" after it, and \"पर\" is missing. The meaning is still clear."},
+  "follow_time_08": {"correct": false, "note": "\"8:30 बजे\" is read as \"आठ बजकर तीस मिनट\". That is a normal way to say the time, but here it needs \"पर\" after it, and \"पर\" is missing. The meaning is still clear."},
+  "follow_time_02": {"correct": true},
+  "pron_hing_num_04": {"correct": false, "note": "\"7:45 बजे\" is read as \"सात बजकर पैंतालीस मिनट\". That is a normal way to say the time, but here it needs \"पर\" after it, and \"पर\" is missing. The meaning is still clear."},
+  "follow_time_03": {"correct": false, "note": "\"10:45 बजे\" is read as \"दस बजकर पैंतालीस मिनट\". That is a normal way to say the time, but here it needs \"पर\" after it, and \"पर\" is missing. The meaning is still clear."},
+  "follow_time_05": {"correct": false, "note": "\"12:10 बजे\" is read as \"बारह बजकर दस मिनट\". That is a normal way to say the time, but here it needs \"पर\" after it, and \"पर\" is missing. The meaning is still clear."},
+  "pron_en_acr_04": {"correct": true},
+  "follow_time_06": {"correct": false, "note": "\"7:05 बजे\" is read as \"सात बजकर पाँच मिनट\". That is a normal way to say the time, but here it needs \"पर\" after it, and \"पर\" is missing. The meaning is still clear."}
 }

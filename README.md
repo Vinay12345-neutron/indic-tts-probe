@@ -11,16 +11,18 @@ clip, playable, with what each listener heard.
 **Status: day 2.** 40 pronunciation prompts in Hindi, Indian English and Hinglish, plus a small check
 of nine more Indian languages. More listening, the findings and a video are still to come.
 
-**First finding (Bulbul v4 Flash).** Clock times with minutes lose the word "बजे": "7:45 बजे" is spoken
-as "सात बजकर पैंतालीस मिनट". Both listeners reported a difference in all 3 takes of 2 sentences, and in
-8 of 8 follow-up sentences. Times on the hour, such as "9:00 बजे", kept it. One clip has been confirmed
-by ear so far.
+**First finding (Bulbul v4 Flash).** Clock times with minutes are reworded and lose a small word.
+"7:45 बजे" is spoken as "सात बजकर पैंतालीस मिनट", which should be followed by "पर" in these sentences.
+The meaning stays clear, so this is a minor grammar slip, but a consistent one: it was confirmed by ear
+in 10 of 10 sentences with minutes. Both times on the hour, such as "9:00 बजे", were read as written.
+Three other clips that both listeners flagged sounded correct to a person, which is why the ear check
+has the final say.
 
 ## Why
 
 A voice can sound natural and still drop a word, or misread an amount, a time or a name. That matters
-in a payment reminder or a delivery call. The first confirmed example: "6:30 बजे होगी" was spoken as
-"छह बजकर तीस मिनट होगी". The meaning survived, but the word "बजे" did not.
+in a payment reminder or a delivery call. This tool
+finds those cases, checks whether they repeat, and lets anyone hear them.
 
 ## How it works
 
@@ -61,7 +63,7 @@ python -m tts_probe run                 # generate, transcribe and score
 python -m tts_probe run --no-whisper    # without a GPU
 python -m tts_probe run --prompts data/multilingual.jsonl   # nine more languages
 python -m tts_probe run --prompts data/followups.jsonl      # follow-up tests
-python -m tts_probe draft --like pron_hing_num_04 --mistake '"बजे" was dropped'
+python -m tts_probe draft --like pron_hing_num_04 --mistake '"पर" is missing after "मिनट"'
 python -m tts_probe report              # score saved results again, without API calls
 python -m unittest discover -s tests -t .
 ```
