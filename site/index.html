@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indic TTS Probe</title>
+<meta name="description" content="Hear where Indian-language text-to-speech says something other than what was typed.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Indic TTS Probe</h1>
+  <p class="lead">Does Indian-language text-to-speech really say what you typed? Press play and check for yourself.</p>
+</header>
+<main>
+  <section aria-labelledby="h-fail">
+    <h2 id="h-fail">Mistakes confirmed by ear</h2>
+    <div id="confirmed"></div>
+  </section>
+  <section aria-labelledby="h-count">
+    <h2 id="h-count">Results so far</h2>
+    <p id="summary"></p>
+    <div class="scroll"><table id="counts"><thead><tr><th>Category</th><th>Clips</th><th>Pass</th><th>One listener differs</th><th>Both differ</th></tr></thead><tbody></tbody></table></div>
+    <p class="note">One take per prompt with one voice per language, so these are counts and not a ranking. A mismatch is only a suspicion until someone has listened.</p>
+  </section>
+  <section aria-labelledby="h-all">
+    <h2 id="h-all">Every clip</h2>
+    <form id="filters" class="filters">
+      <label>Search <input type="search" name="q" autocomplete="off"></label>
+      <label>Language <select name="language"><option value="">All</option></select></label>
+      <label>Category <select name="category"><option value="">All</option></select></label>
+      <label>Result <select name="result"><option value="">All</option></select></label>
+    </form>
+    <p id="shown" role="status"></p>
+    <div id="clips"></div>
+  </section>
+  <section aria-labelledby="h-how">
+    <h2 id="h-how">How each clip is checked</h2>
+    <ol>
+      <li><b>Bulbul v4 Flash</b> speaks the prompt.</li>
+      <li><b>Saaras v4</b> writes down what it hears. For Hindi and English, <b>Whisper turbo</b> does the same separately.</li>
+      <li>Both transcripts are compared with the prompt. Reviewed spellings and valid ways to read a number count as correct.</li>
+      <li><b>Sarvam Prism</b> gives the probability that the meaning survived.</li>
+      <li>A person listens and decides.</li>
+      <li>For a confirmed mistake, <b>Sarvam 105B</b> drafts new sentences that could trigger it again. The reviewed ones become follow-up tests.</li>
+    </ol>
+    <p class="note">The nine languages other than Hindi and English have two prompts each, one listener, and no native-speaker review yet. All voices are AI-generated.</p>
+  </section>
+</main>
+<footer><a href="https://github.com/Vinay12345-neutron/indic-tts-probe">Code and setup on GitHub</a></footer>
+<script src="app.js"></script>
+</body>
+</html>

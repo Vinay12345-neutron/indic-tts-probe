@@ -1,0 +1,20 @@
+:root{color-scheme:light dark;--bg:#fbfaf7;--fg:#1f2328;--soft:#5b6169;--line:#d9d6ce;--card:#fff;--accent:#0b5c8a;--bad:#a8321f;--ok:#22693c;--maybe:#7a5200}
+@media(prefers-color-scheme:dark){:root{--bg:#15181b;--fg:#e9e7e1;--soft:#a7adb4;--line:#363b41;--card:#1d2125;--accent:#7cc4ee;--bad:#ff9d8a;--ok:#85d19f;--maybe:#e9bd62}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.55 system-ui,"Nirmala UI","Noto Sans",sans-serif}
+header,main,footer{max-width:60rem;margin:0 auto;padding:0 1.1rem}
+.top{padding-top:2.5rem}h1{font-size:2.2rem;line-height:1.15;margin:0}.lead{font-size:1.15rem;color:var(--soft);max-width:38rem;margin:.6rem 0 0}
+h2{font-size:1.35rem;margin:2.4rem 0 .7rem}a{color:var(--accent)}footer{padding-block:2.5rem}
+.clip{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1.1rem;margin:.8rem 0}
+.clip h3{font-size:1.12rem;font-weight:600;margin:0 0 .5rem;overflow-wrap:anywhere}
+.meta{display:flex;flex-wrap:wrap;gap:.3rem .9rem;color:var(--soft);font-size:.9rem;margin:0 0 .4rem}
+.state{font-weight:600}.bad{color:var(--bad)}.ok{color:var(--ok)}.maybe{color:var(--maybe)}
+audio{width:100%;height:40px;margin:.2rem 0 .5rem}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:.2rem .9rem;margin:0}dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
+summary{cursor:pointer;color:var(--accent);margin-top:.5rem}pre{overflow-x:auto;font-size:.85rem;border:1px solid var(--line);border-radius:6px;padding:.6rem}
+.filters{display:flex;flex-wrap:wrap;gap:.8rem}.filters label{display:grid;gap:.2rem;font-size:.9rem;color:var(--soft);flex:1 1 11rem}
+input,select{font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:.45rem .55rem;width:100%}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{text-align:right;padding:.4rem .6rem;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}th:first-child,td:first-child{text-align:left}
+.note{color:var(--soft);font-size:.93rem;max-width:46rem}
+@media(max-width:34rem){dl{grid-template-columns:1fr}dd{margin-bottom:.4rem}}

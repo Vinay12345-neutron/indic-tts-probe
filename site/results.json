@@ -1,0 +1,1736 @@
+[
+ {
+  "id": "pron_hing_num_01",
+  "text": "आपका order number 482910 है, delivery शाम 6:30 बजे होगी।",
+  "lang": "hi-IN",
+  "language": "Hinglish",
+  "category": "numbers",
+  "auto": "both",
+  "takes": "Every listener differs in 3 of 3 takes",
+  "heard": true,
+  "result": "confirmed",
+  "ear_note": "\"6:30 बजे होगी\" is read as \"छह बजकर तीस मिनट होगी\". The meaning is the same, but the word \"बजे\" is gone.",
+  "saaras": "आपका ऑर्डर नंबर चार आठ दो नौ एक शून्य है। डिलीवरी शाम छह बजकर तीस मिनट होगी।",
+  "whisper": "आपका ओर्डर नंबर 482910 है, डिलिवरी शाम 6 बज कर 30 मिनिट होगी.",
+  "differs": {
+   "saaras": [
+    [
+     "पर",
+     ""
+    ]
+   ],
+   "whisper": [
+    [
+     "पर",
+     ""
+    ]
+   ]
+  },
+  "drafted_by": "",
+  "prism": 0.9752,
+  "flags": [],
+  "audio": "audio/pron_hing_num_01.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='आपका order number 482910 है, delivery शाम 6:30 बजे होगी।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_en_num_01",
+  "text": "Please pay ₹1,50,000 before 3 November.",
+  "lang": "en-IN",
+  "language": "Indian English",
+  "category": "numbers",
+  "auto": "pass",
+  "takes": "",
+  "heard": true,
+  "result": "heard_ok",
+  "ear_note": "",
+  "saaras": "Please pay one lakh fifty thousand rupees before third November.",
+  "whisper": "Please pay 1,50,000 rupees before 3rd November.",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.972,
+  "flags": [
+   "clipping"
+  ],
+  "audio": "audio/pron_en_num_01.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='Please pay ₹1,50,000 before 3 November.',\n    language_code='en-IN',\n    speaker='aparna_en_companion',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_hing_mix_01",
+  "text": "कल की meeting postpone हो गई है, please सबको message कर दो।",
+  "lang": "hi-IN",
+  "language": "Hinglish",
+  "category": "hinglish",
+  "auto": "one",
+  "takes": "",
+  "heard": true,
+  "result": "heard_ok",
+  "ear_note": "",
+  "saaras": "कल की मीटिंग पोस्टपोन हो गई है प्लीज़ सबको मैसेज कर दो",
+  "whisper": "कल की मीटिंग पोस्पोन हो गई है, प्लीज सब को मेसेज कर दो.",
+  "differs": {
+   "whisper": [
+    [
+     "postpone",
+     "पोस्पोन"
+    ]
+   ]
+  },
+  "drafted_by": "",
+  "prism": 0.9762,
+  "flags": [],
+  "audio": "audio/pron_hing_mix_01.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='कल की meeting postpone हो गई है, please सबको message कर दो।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_en_name_01",
+  "text": "The train to तिरुवनंतपुरम leaves from platform five.",
+  "lang": "en-IN",
+  "language": "Indian English",
+  "category": "names",
+  "auto": "one",
+  "takes": "",
+  "heard": true,
+  "result": "heard_ok",
+  "ear_note": "",
+  "saaras": "The train to Thiruvananthapuram leaves from platform five.",
+  "whisper": "The train to Tiruvannandpuram leaves from Platform 5.",
+  "differs": {
+   "whisper": [
+    [
+     "tiruvananthapuram",
+     "tiruvannandpuram"
+    ]
+   ]
+  },
+  "drafted_by": "",
+  "prism": 0.9712,
+  "flags": [],
+  "audio": "audio/pron_en_name_01.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='The train to तिरुवनंतपुरम leaves from platform five.',\n    language_code='en-IN',\n    speaker='aparna_en_companion',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_hi_acr_01",
+  "text": "ISRO ने आज एक नया satellite launch किया।",
+  "lang": "hi-IN",
+  "language": "Hinglish",
+  "category": "acronyms",
+  "auto": "one",
+  "takes": "",
+  "heard": true,
+  "result": "heard_ok",
+  "ear_note": "",
+  "saaras": "इसरो ने आज एक नया सैटेलाइट लॉन्च किया।",
+  "whisper": "इस रो ने आज एक नया साटलाइट लाँच किया.",
+  "differs": {
+   "whisper": [
+    [
+     "satellite",
+     "साटलाइट"
+    ]
+   ]
+  },
+  "drafted_by": "",
+  "prism": 0.9693,
+  "flags": [],
+  "audio": "audio/pron_hi_acr_01.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='ISRO ने आज एक नया satellite launch किया।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_en_num_02",
+  "text": "Your PNR is 2458136790.",
+  "lang": "en-IN",
+  "language": "Indian English",
+  "category": "numbers",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "Your P N R is two four five eight one three six seven nine zero",
+  "whisper": "Your PNR is 245-813-6790.",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.973,
+  "flags": [
+   "clipping"
+  ],
+  "audio": "audio/pron_en_num_02.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='Your PNR is 2458136790.',\n    language_code='en-IN',\n    speaker='aparna_en_companion',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_hing_num_02",
+  "text": "मेरा phone number 9876543210 है।",
+  "lang": "hi-IN",
+  "language": "Hinglish",
+  "category": "numbers",
+  "auto": "one",
+  "takes": "",
+  "heard": false,
+  "result": "one",
+  "ear_note": "",
+  "saaras": "मेरा फ़ोन नंबर नौ आठ सात छह पाँच चार तीन दो एक शून्य है।",
+  "whisper": "मेरा फोन नमबर 987654321 है",
+  "differs": {
+   "whisper": [
+    [
+     "number 9876543210",
+     "नमबर 987654321"
+    ]
+   ]
+  },
+  "drafted_by": "",
+  "prism": 0.9736,
+  "flags": [],
+  "audio": "audio/pron_hing_num_02.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='मेरा phone number 9876543210 है।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_en_num_03",
+  "text": "The meeting starts at 6:30 in the evening.",
+  "lang": "en-IN",
+  "language": "Indian English",
+  "category": "numbers",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "The meeting starts at six thirty in the evening.",
+  "whisper": "The meeting starts at 6.30 in the evening.",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.977,
+  "flags": [],
+  "audio": "audio/pron_en_num_03.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='The meeting starts at 6:30 in the evening.',\n    language_code='en-IN',\n    speaker='aparna_en_companion',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_hi_num_03",
+  "text": "यह किताब ₹499 की है।",
+  "lang": "hi-IN",
+  "language": "Hindi",
+  "category": "numbers",
+  "auto": "one",
+  "takes": "",
+  "heard": false,
+  "result": "one",
+  "ear_note": "",
+  "saaras": "ये किताब चार सौ निन्यानवे रुपये की है।",
+  "whisper": "ये किताब 499 रुपे की है.",
+  "differs": {
+   "whisper": [
+    [
+     "रुपये",
+     "रुपे"
+    ]
+   ]
+  },
+  "drafted_by": "",
+  "prism": 0.9725,
+  "flags": [],
+  "audio": "audio/pron_hi_num_03.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='यह किताब ₹499 की है।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_hing_num_04",
+  "text": "Train 7:45 बजे platform 9 से चलेगी।",
+  "lang": "hi-IN",
+  "language": "Hinglish",
+  "category": "numbers",
+  "auto": "both",
+  "takes": "Every listener differs in 3 of 3 takes",
+  "heard": false,
+  "result": "both",
+  "ear_note": "",
+  "saaras": "ट्रेन सात बजकर पैंतालीस मिनट प्लेटफॉर्म नौ से चलेगी।",
+  "whisper": "ट्रेन 7 बच कर 45 मिनिट, प्लाटफॉर्म 9 से चलेगी.",
+  "differs": {
+   "saaras": [
+    [
+     "पर",
+     ""
+    ]
+   ],
+   "whisper": [
+    [
+     "बजकर",
+     "बच कर"
+    ],
+    [
+     "पर platform",
+     "प्लाटफॉर्म"
+    ]
+   ]
+  },
+  "drafted_by": "",
+  "prism": 0.9754,
+  "flags": [],
+  "audio": "audio/pron_hing_num_04.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='Train 7:45 बजे platform 9 से चलेगी।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_en_num_04",
+  "text": "The total is 2.5 percent of 80,000.",
+  "lang": "en-IN",
+  "language": "Indian English",
+  "category": "numbers",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "The total is two point five percent of eighty thousand",
+  "whisper": "The total is 2.5% of 80,000.",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9742,
+  "flags": [],
+  "audio": "audio/pron_en_num_04.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='The total is 2.5 percent of 80,000.',\n    language_code='en-IN',\n    speaker='aparna_en_companion',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_hi_num_05",
+  "text": "भारत 15 अगस्त 1947 को आज़ाद हुआ।",
+  "lang": "hi-IN",
+  "language": "Hindi",
+  "category": "numbers",
+  "auto": "one",
+  "takes": "",
+  "heard": false,
+  "result": "one",
+  "ear_note": "",
+  "saaras": "भारत पंद्रह अगस्त उन्नीस सौ सैंतालीस को आज़ाद हुआ।",
+  "whisper": "भारत 15 अगस्ट 1947 को आजाद हुआ.",
+  "differs": {
+   "whisper": [
+    [
+     "अगस्त",
+     "अगस्ट"
+    ]
+   ]
+  },
+  "drafted_by": "",
+  "prism": 0.9698,
+  "flags": [],
+  "audio": "audio/pron_hi_num_05.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='भारत 15 अगस्त 1947 को आज़ाद हुआ।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_en_num_05",
+  "text": "Call me at 9:05 PM.",
+  "lang": "en-IN",
+  "language": "Indian English",
+  "category": "numbers",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "Call me at nine o five p m",
+  "whisper": "Call me at 9.05pm.",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9718,
+  "flags": [],
+  "audio": "audio/pron_en_num_05.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='Call me at 9:05 PM.',\n    language_code='en-IN',\n    speaker='aparna_en_companion',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_hing_mix_02",
+  "text": "मैंने आपका email अभी check किया है।",
+  "lang": "hi-IN",
+  "language": "Hinglish",
+  "category": "hinglish",
+  "auto": "one",
+  "takes": "",
+  "heard": false,
+  "result": "one",
+  "ear_note": "",
+  "saaras": "मैंने आपका ईमेल अभी चेक किया है।",
+  "whisper": "मैंने आपका इमेल अभी चक्किया है.",
+  "differs": {
+   "whisper": [
+    [
+     "email",
+     "इमेल"
+    ],
+    [
+     "check किया",
+     "चक्किया"
+    ]
+   ]
+  },
+  "drafted_by": "",
+  "prism": 0.974,
+  "flags": [],
+  "audio": "audio/pron_hing_mix_02.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='मैंने आपका email अभी check किया है।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_hing_mix_03",
+  "text": "कल office से थोड़ा late आऊँगा।",
+  "lang": "hi-IN",
+  "language": "Hinglish",
+  "category": "hinglish",
+  "auto": "one",
+  "takes": "",
+  "heard": false,
+  "result": "one",
+  "ear_note": "",
+  "saaras": "कल ऑफिस से थोड़ा लेट आऊँगा",
+  "whisper": "कल अफिस से थोड़ा लेट आउंगा?",
+  "differs": {
+   "whisper": [
+    [
+     "office",
+     "अफिस"
+    ]
+   ]
+  },
+  "drafted_by": "",
+  "prism": 0.9719,
+  "flags": [],
+  "audio": "audio/pron_hing_mix_03.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='कल office से थोड़ा late आऊँगा।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_hing_mix_04",
+  "text": "इस weekend हम movie देखने जा रहे हैं।",
+  "lang": "hi-IN",
+  "language": "Hinglish",
+  "category": "hinglish",
+  "auto": "one",
+  "takes": "",
+  "heard": false,
+  "result": "one",
+  "ear_note": "",
+  "saaras": "इस वीकेंड हम मूवी देखने जा रहे हैं",
+  "whisper": "इस वीकेन हम मुवी देखने जा रहे हैं?",
+  "differs": {
+   "whisper": [
+    [
+     "weekend",
+     "वीकेन"
+    ],
+    [
+     "movie",
+     "मुवी"
+    ]
+   ]
+  },
+  "drafted_by": "",
+  "prism": 0.9725,
+  "flags": [],
+  "audio": "audio/pron_hing_mix_04.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='इस weekend हम movie देखने जा रहे हैं।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_hing_mix_05",
+  "text": "अपना password किसी के साथ share मत करना।",
+  "lang": "hi-IN",
+  "language": "Hinglish",
+  "category": "hinglish",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "अपना पासवर्ड किसी के साथ शेयर मत करना।",
+  "whisper": "अपना password किसी के साथ share मत करना.",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9707,
+  "flags": [],
+  "audio": "audio/pron_hing_mix_05.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='अपना password किसी के साथ share मत करना।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_hing_mix_06",
+  "text": "Doctor ने report देखकर medicine बदल दी।",
+  "lang": "hi-IN",
+  "language": "Hinglish",
+  "category": "hinglish",
+  "auto": "one",
+  "takes": "",
+  "heard": false,
+  "result": "one",
+  "ear_note": "",
+  "saaras": "डॉक्टर ने रिपोर्ट देखकर मेडिसिन बदल दी।",
+  "whisper": "दॉक्टर ने रिपोर्ट देखकर मेडिसिन बदल दी,",
+  "differs": {
+   "whisper": [
+    [
+     "doctor",
+     "दॉक्टर"
+    ]
+   ]
+  },
+  "drafted_by": "",
+  "prism": 0.9639,
+  "flags": [],
+  "audio": "audio/pron_hing_mix_06.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='Doctor ने report देखकर medicine बदल दी।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_hing_mix_07",
+  "text": "Online payment fail हो गया, फिर से try करो।",
+  "lang": "hi-IN",
+  "language": "Hinglish",
+  "category": "hinglish",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "ऑनलाइन पेमेंट फेल हो गया फिर से ट्राई करो।",
+  "whisper": "Online payment fail हो गया, फिर से try करो.",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9759,
+  "flags": [],
+  "audio": "audio/pron_hing_mix_07.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='Online payment fail हो गया, फिर से try करो।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_hing_mix_08",
+  "text": "मुझे एक window seat चाहिए।",
+  "lang": "hi-IN",
+  "language": "Hinglish",
+  "category": "hinglish",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "मुझे एक विंडो सीट चाहिए।",
+  "whisper": "मुझे एक window seat चाहिए.",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.964,
+  "flags": [],
+  "audio": "audio/pron_hing_mix_08.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='मुझे एक window seat चाहिए।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_hing_mix_09",
+  "text": "Laptop की battery जल्दी खत्म हो जाती है।",
+  "lang": "hi-IN",
+  "language": "Hinglish",
+  "category": "hinglish",
+  "auto": "one",
+  "takes": "",
+  "heard": false,
+  "result": "one",
+  "ear_note": "",
+  "saaras": "लैपटॉप की बैटरी जल्दी ख़त्म हो जाती है।",
+  "whisper": "लाप्टॉप की बैटरी जल्दी खतम हो जाती है",
+  "differs": {
+   "whisper": [
+    [
+     "laptop",
+     "लाप्टॉप"
+    ],
+    [
+     "खत्म",
+     "खतम"
+    ]
+   ]
+  },
+  "drafted_by": "",
+  "prism": 0.9744,
+  "flags": [],
+  "audio": "audio/pron_hing_mix_09.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='Laptop की battery जल्दी खत्म हो जाती है।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_hing_mix_10",
+  "text": "Project की deadline अगले Friday है।",
+  "lang": "hi-IN",
+  "language": "Hinglish",
+  "category": "hinglish",
+  "auto": "one",
+  "takes": "",
+  "heard": false,
+  "result": "one",
+  "ear_note": "",
+  "saaras": "प्रोजेक्ट की डेडलाइन अगले फ्राइडे है।",
+  "whisper": "प्रोजेक्क की डेडलाइन अगले फ्राइडे है.",
+  "differs": {
+   "whisper": [
+    [
+     "project",
+     "प्रोजेक्क"
+    ]
+   ]
+  },
+  "drafted_by": "",
+  "prism": 0.9704,
+  "flags": [],
+  "audio": "audio/pron_hing_mix_10.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='Project की deadline अगले Friday है।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_en_name_02",
+  "text": "Please send the file to अनिरुद्ध before lunch.",
+  "lang": "en-IN",
+  "language": "Indian English",
+  "category": "names",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "Please send the file to Anirudh before lunch.",
+  "whisper": "Please send the file to Aniruddh before lunch.",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9688,
+  "flags": [],
+  "audio": "audio/pron_en_name_02.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='Please send the file to अनिरुद्ध before lunch.',\n    language_code='en-IN',\n    speaker='aparna_en_companion',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_en_name_03",
+  "text": "We are meeting near चाँदनी चौक today.",
+  "lang": "en-IN",
+  "language": "Indian English",
+  "category": "names",
+  "auto": "one",
+  "takes": "",
+  "heard": false,
+  "result": "one",
+  "ear_note": "",
+  "saaras": "We are meeting near Chandni Chowk today.",
+  "whisper": "We are meeting near Chandni Chalk today.",
+  "differs": {
+   "whisper": [
+    [
+     "chowk",
+     "chalk"
+    ]
+   ]
+  },
+  "drafted_by": "",
+  "prism": 0.974,
+  "flags": [],
+  "audio": "audio/pron_en_name_03.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='We are meeting near चाँदनी चौक today.',\n    language_code='en-IN',\n    speaker='aparna_en_companion',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_en_name_04",
+  "text": "My friend ऐश्वर्या lives in Mysuru.",
+  "lang": "en-IN",
+  "language": "Indian English",
+  "category": "names",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "My friend Aishwarya lives in Mysuru.",
+  "whisper": "My friend Aishwarya lives in my suru.",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9747,
+  "flags": [],
+  "audio": "audio/pron_en_name_04.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='My friend ऐश्वर्या lives in Mysuru.',\n    language_code='en-IN',\n    speaker='aparna_en_companion',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_en_name_05",
+  "text": "Is कोझिकोड far from here?",
+  "lang": "en-IN",
+  "language": "Indian English",
+  "category": "names",
+  "auto": "one",
+  "takes": "",
+  "heard": false,
+  "result": "one",
+  "ear_note": "",
+  "saaras": "Is Kozhikode far from here?",
+  "whisper": "Is Cozy Code far from here?",
+  "differs": {
+   "whisper": [
+    [
+     "kozhikode",
+     "cozy code"
+    ]
+   ]
+  },
+  "drafted_by": "",
+  "prism": 0.9658,
+  "flags": [],
+  "audio": "audio/pron_en_name_05.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='Is कोझिकोड far from here?',\n    language_code='en-IN',\n    speaker='aparna_en_companion',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_hi_name_06",
+  "text": "विशाखापट्टनम से गाड़ी आज आएगी।",
+  "lang": "hi-IN",
+  "language": "Hindi",
+  "category": "names",
+  "auto": "both",
+  "takes": "Every listener differs in 2 of 3 takes",
+  "heard": false,
+  "result": "both",
+  "ear_note": "",
+  "saaras": "विशाखापट्टनम से गाड़ी आ जाएगी।",
+  "whisper": "विशाका पटनम से गाड़ी आ जाएगी",
+  "differs": {
+   "saaras": [
+    [
+     "आज आएगी",
+     "आ जाएगी"
+    ]
+   ],
+   "whisper": [
+    [
+     "विशाखापटनम",
+     "विशाका पटनम"
+    ],
+    [
+     "आज आएगी",
+     "आ जाएगी"
+    ]
+   ]
+  },
+  "drafted_by": "",
+  "prism": 0.1797,
+  "flags": [],
+  "audio": "audio/pron_hi_name_06.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='विशाखापट्टनम से गाड़ी आज आएगी।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_hi_name_07",
+  "text": "डॉक्टर वेंकटरमण कल छुट्टी पर हैं।",
+  "lang": "hi-IN",
+  "language": "Hindi",
+  "category": "names",
+  "auto": "both",
+  "takes": "Every listener differs in 2 of 3 takes",
+  "heard": false,
+  "result": "both",
+  "ear_note": "",
+  "saaras": "डॉक्टर वेंकटमण कल छुट्टी पर हैं।",
+  "whisper": "डॉक्टर वेंकट मनन कल छुट्टी पर हैं.",
+  "differs": {
+   "saaras": [
+    [
+     "वेंकटरमण",
+     "वेंकटमण"
+    ]
+   ],
+   "whisper": [
+    [
+     "वेंकटरमन",
+     "वेंकट मनन"
+    ]
+   ]
+  },
+  "drafted_by": "",
+  "prism": 0.9545,
+  "flags": [],
+  "audio": "audio/pron_hi_name_07.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='डॉक्टर वेंकटरमण कल छुट्टी पर हैं।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_hi_name_08",
+  "text": "हम लोग तिरुचिरापल्ली में रहते हैं।",
+  "lang": "hi-IN",
+  "language": "Hindi",
+  "category": "names",
+  "auto": "one",
+  "takes": "",
+  "heard": false,
+  "result": "one",
+  "ear_note": "",
+  "saaras": "हम लोग तिरुचिरापल्ली में रहते हैं।",
+  "whisper": "हम लोग तिरुछरा पल्ली में रहते हैं",
+  "differs": {
+   "whisper": [
+    [
+     "तिरुचिरापल्ली",
+     "तिरुछरा पल्ली"
+    ]
+   ]
+  },
+  "drafted_by": "",
+  "prism": 0.976,
+  "flags": [],
+  "audio": "audio/pron_hi_name_08.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='हम लोग तिरुचिरापल्ली में रहते हैं।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_en_acr_02",
+  "text": "Your EMI is due tomorrow.",
+  "lang": "en-IN",
+  "language": "Indian English",
+  "category": "acronyms",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "Your EMI is due tomorrow.",
+  "whisper": "Your EMI is due tomorrow.",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9753,
+  "flags": [],
+  "audio": "audio/pron_en_acr_02.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='Your EMI is due tomorrow.',\n    language_code='en-IN',\n    speaker='aparna_en_companion',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_hing_acr_03",
+  "text": "अपना OTP किसी को मत बताना।",
+  "lang": "hi-IN",
+  "language": "Hinglish",
+  "category": "acronyms",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "अपना ओ टी पी किसी को मत बताना।",
+  "whisper": "अपना OTP किसी को मत बताना.",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9511,
+  "flags": [],
+  "audio": "audio/pron_hing_acr_03.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='अपना OTP किसी को मत बताना।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_en_acr_04",
+  "text": "NASA and ISRO worked together on it.",
+  "lang": "en-IN",
+  "language": "Indian English",
+  "category": "acronyms",
+  "auto": "both",
+  "takes": "Every listener differs in 2 of 3 takes",
+  "heard": false,
+  "result": "both",
+  "ear_note": "",
+  "saaras": "NASA and Isro work together on it.",
+  "whisper": "NASA and ISRO work together on it.",
+  "differs": {
+   "saaras": [
+    [
+     "worked",
+     "work"
+    ]
+   ],
+   "whisper": [
+    [
+     "worked",
+     "work"
+    ]
+   ]
+  },
+  "drafted_by": "",
+  "prism": 0.9385,
+  "flags": [
+   "clipping"
+  ],
+  "audio": "audio/pron_en_acr_04.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='NASA and ISRO worked together on it.',\n    language_code='en-IN',\n    speaker='aparna_en_companion',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_hing_acr_05",
+  "text": "UPI से payment हो गया।",
+  "lang": "hi-IN",
+  "language": "Hinglish",
+  "category": "acronyms",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "यूपीआई से पेमेंट हो गया।",
+  "whisper": "UPI से पेमेंट हो गया,",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9609,
+  "flags": [],
+  "audio": "audio/pron_hing_acr_05.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='UPI से payment हो गया।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_en_acr_06",
+  "text": "The ATM near the IIT gate is closed.",
+  "lang": "en-IN",
+  "language": "Indian English",
+  "category": "acronyms",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "The A T M near the I I T gate is closed.",
+  "whisper": "The ATM near the IIT gate is closed.",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9737,
+  "flags": [],
+  "audio": "audio/pron_en_acr_06.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='The ATM near the IIT gate is closed.',\n    language_code='en-IN',\n    speaker='aparna_en_companion',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_en_unit_01",
+  "text": "The speed limit is 60 km/h here.",
+  "lang": "en-IN",
+  "language": "Indian English",
+  "category": "units and addresses",
+  "auto": "one",
+  "takes": "",
+  "heard": false,
+  "result": "one",
+  "ear_note": "",
+  "saaras": "The speed limit is sixty kilometer per hour here.",
+  "whisper": "The speed limit is 60 km per hour here.",
+  "differs": {
+   "saaras": [
+    [
+     "kilometers",
+     "kilometer"
+    ]
+   ]
+  },
+  "drafted_by": "",
+  "prism": 0.9763,
+  "flags": [],
+  "audio": "audio/pron_en_unit_01.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='The speed limit is 60 km/h here.',\n    language_code='en-IN',\n    speaker='aparna_en_companion',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_hing_unit_02",
+  "text": "मुझे 5 kg चावल चाहिए।",
+  "lang": "hi-IN",
+  "language": "Hinglish",
+  "category": "units and addresses",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "मुझे पाँच किलोग्राम चावल चाहिए।",
+  "whisper": "मुझे 5 kg चावल चाहिए.",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.974,
+  "flags": [],
+  "audio": "audio/pron_hing_unit_02.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='मुझे 5 kg चावल चाहिए।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_en_unit_03",
+  "text": "Visit www.example.com for details.",
+  "lang": "en-IN",
+  "language": "Indian English",
+  "category": "units and addresses",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "Visit www dot e x a m p l e dot com for details",
+  "whisper": "Visit www.example.com for details.",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9714,
+  "flags": [
+   "clipping"
+  ],
+  "audio": "audio/pron_en_unit_03.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='Visit www.example.com for details.',\n    language_code='en-IN',\n    speaker='aparna_en_companion',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_en_unit_04",
+  "text": "Send it to ravi@upi please.",
+  "lang": "en-IN",
+  "language": "Indian English",
+  "category": "units and addresses",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "Send it to R A V I at U P I please",
+  "whisper": "send it to ravi at upi please.",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9627,
+  "flags": [],
+  "audio": "audio/pron_en_unit_04.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='Send it to ravi@upi please.',\n    language_code='en-IN',\n    speaker='aparna_en_companion',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_hi_unit_05",
+  "text": "आज तापमान 38°C है।",
+  "lang": "hi-IN",
+  "language": "Hindi",
+  "category": "units and addresses",
+  "auto": "one",
+  "takes": "",
+  "heard": false,
+  "result": "one",
+  "ear_note": "",
+  "saaras": "आज तापमान अड़तीस डिग्री सेल्सियस है।",
+  "whisper": "आज तापमान 38 डिग्री Celsius है.",
+  "differs": {
+   "whisper": [
+    [
+     "c",
+     "celsius"
+    ]
+   ]
+  },
+  "drafted_by": "",
+  "prism": 0.9736,
+  "flags": [],
+  "audio": "audio/pron_hi_unit_05.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='आज तापमान 38°C है।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "pron_en_unit_06",
+  "text": "The room is 12 ft wide.",
+  "lang": "en-IN",
+  "language": "Indian English",
+  "category": "units and addresses",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "The room is twelve foot wide.",
+  "whisper": "The room is 12 foot wide.",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9746,
+  "flags": [],
+  "audio": "audio/pron_en_unit_06.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='The room is 12 ft wide.',\n    language_code='en-IN',\n    speaker='aparna_en_companion',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "follow_time_01",
+  "text": "बस 8:15 बजे स्टैंड पर आएगी।",
+  "lang": "hi-IN",
+  "language": "Hindi",
+  "category": "clock times (follow-up)",
+  "auto": "both",
+  "takes": "",
+  "heard": false,
+  "result": "both",
+  "ear_note": "",
+  "saaras": "बस आठ बजकर पंद्रह मिनट स्टैंड पर आएगी।",
+  "whisper": "बस आठ बच कर पंदरा मिनट स्टैन्ड पर आएगी.",
+  "differs": {
+   "saaras": [
+    [
+     "पर",
+     ""
+    ]
+   ],
+   "whisper": [
+    [
+     "बजकर पंद्रह",
+     "बच कर पंदरा"
+    ],
+    [
+     "पर स्टैंड",
+     "स्टैन्ड"
+    ]
+   ]
+  },
+  "drafted_by": "Sarvam 105B, reviewed by hand",
+  "prism": 0.9753,
+  "flags": [
+   "clipping"
+  ],
+  "audio": "audio/follow_time_01.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='बस 8:15 बजे स्टैंड पर आएगी।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "follow_time_02",
+  "text": "दुकान 9:00 बजे बंद हो जाएगी।",
+  "lang": "hi-IN",
+  "language": "Hindi",
+  "category": "clock times (follow-up)",
+  "auto": "one",
+  "takes": "",
+  "heard": false,
+  "result": "one",
+  "ear_note": "",
+  "saaras": "दुकान नौ बजे बंद हो जाएगी।",
+  "whisper": "दुकान नौ बचे बंद हो जाएगी?",
+  "differs": {
+   "whisper": [
+    [
+     "बजे",
+     "बचे"
+    ]
+   ]
+  },
+  "drafted_by": "Sarvam 105B, reviewed by hand",
+  "prism": 0.9778,
+  "flags": [],
+  "audio": "audio/follow_time_02.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='दुकान 9:00 बजे बंद हो जाएगी।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "follow_time_03",
+  "text": "मीटिंग 10:45 बजे कमरे में होगी।",
+  "lang": "hi-IN",
+  "language": "Hindi",
+  "category": "clock times (follow-up)",
+  "auto": "both",
+  "takes": "",
+  "heard": false,
+  "result": "both",
+  "ear_note": "",
+  "saaras": "मीटिंग दस बजकर पैंतालीस मिनट कमरे में होगी।",
+  "whisper": "Meeting 10 बच कर 45 मिनिट कमरे में होगी.",
+  "differs": {
+   "saaras": [
+    [
+     "पर",
+     ""
+    ]
+   ],
+   "whisper": [
+    [
+     "बजकर",
+     "बच कर"
+    ],
+    [
+     "पर",
+     ""
+    ]
+   ]
+  },
+  "drafted_by": "Sarvam 105B, reviewed by hand",
+  "prism": 0.9735,
+  "flags": [],
+  "audio": "audio/follow_time_03.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='मीटिंग 10:45 बजे कमरे में होगी।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "follow_time_04",
+  "text": "बस 3:20 बजे बस स्टैंड से चलेगी।",
+  "lang": "hi-IN",
+  "language": "Hindi",
+  "category": "clock times (follow-up)",
+  "auto": "both",
+  "takes": "",
+  "heard": false,
+  "result": "both",
+  "ear_note": "",
+  "saaras": "बस तीन बजकर बीस मिनट बस स्टैंड से चलेगी।",
+  "whisper": "बस तीन बच कर बीस मिनट बस स्टैन से चलेगी.",
+  "differs": {
+   "saaras": [
+    [
+     "पर",
+     ""
+    ]
+   ],
+   "whisper": [
+    [
+     "बजकर",
+     "बच कर"
+    ],
+    [
+     "पर",
+     ""
+    ],
+    [
+     "स्टैंड",
+     "स्टैन"
+    ]
+   ]
+  },
+  "drafted_by": "Sarvam 105B, reviewed by hand",
+  "prism": 0.9745,
+  "flags": [],
+  "audio": "audio/follow_time_04.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='बस 3:20 बजे बस स्टैंड से चलेगी।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "follow_time_05",
+  "text": "फ्लाइट 12:10 बजे टर्मिनल 3 से जाएगी।",
+  "lang": "hi-IN",
+  "language": "Hindi",
+  "category": "clock times (follow-up)",
+  "auto": "both",
+  "takes": "",
+  "heard": false,
+  "result": "both",
+  "ear_note": "",
+  "saaras": "फ्लाइट बारह बजकर दस मिनट टर्मिनल तीन से जाएगी।",
+  "whisper": "फ्लाइट बारा बच कर दस मिनिट टर्मिनल तीन से जाएगी.",
+  "differs": {
+   "saaras": [
+    [
+     "पर",
+     ""
+    ]
+   ],
+   "whisper": [
+    [
+     "बारह बजकर",
+     "बारा बच कर"
+    ],
+    [
+     "पर",
+     ""
+    ]
+   ]
+  },
+  "drafted_by": "Sarvam 105B, reviewed by hand",
+  "prism": 0.9752,
+  "flags": [],
+  "audio": "audio/follow_time_05.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='फ्लाइट 12:10 बजे टर्मिनल 3 से जाएगी।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "follow_time_06",
+  "text": "दुकान 7:05 बजे बंद हो जाएगी।",
+  "lang": "hi-IN",
+  "language": "Hindi",
+  "category": "clock times (follow-up)",
+  "auto": "both",
+  "takes": "",
+  "heard": false,
+  "result": "both",
+  "ear_note": "",
+  "saaras": "दुकान सात बजकर पाँच मिनट बंद हो जाएगी।",
+  "whisper": "दुकान साथ बच कर पांच मिनट बंध हो जाएगी.",
+  "differs": {
+   "saaras": [
+    [
+     "पर",
+     ""
+    ]
+   ],
+   "whisper": [
+    [
+     "सात बजकर",
+     "साथ बच कर"
+    ],
+    [
+     "पर बंद",
+     "बंध"
+    ]
+   ]
+  },
+  "drafted_by": "Sarvam 105B, reviewed by hand",
+  "prism": 0.9761,
+  "flags": [],
+  "audio": "audio/follow_time_06.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='दुकान 7:05 बजे बंद हो जाएगी।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "follow_time_07",
+  "text": "क्लास 2:00 बजे खत्म हो जाएगी।",
+  "lang": "hi-IN",
+  "language": "Hindi",
+  "category": "clock times (follow-up)",
+  "auto": "one",
+  "takes": "",
+  "heard": false,
+  "result": "one",
+  "ear_note": "",
+  "saaras": "क्लास दो बजे खत्म हो जाएगी।",
+  "whisper": "क्लास दो बजे खतम हो जाएगी.",
+  "differs": {
+   "whisper": [
+    [
+     "खत्म",
+     "खतम"
+    ]
+   ]
+  },
+  "drafted_by": "Sarvam 105B, reviewed by hand",
+  "prism": 0.9738,
+  "flags": [],
+  "audio": "audio/follow_time_07.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='क्लास 2:00 बजे खत्म हो जाएगी।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "follow_time_08",
+  "text": "डिनर 8:30 बजे परोसा जाएगा।",
+  "lang": "hi-IN",
+  "language": "Hindi",
+  "category": "clock times (follow-up)",
+  "auto": "both",
+  "takes": "",
+  "heard": false,
+  "result": "both",
+  "ear_note": "",
+  "saaras": "डिनर आठ बजकर तीस मिनट परोसा जाएगा।",
+  "whisper": "डिनर आठ बचकर 30 मिनिट परोसा जाएगा.",
+  "differs": {
+   "saaras": [
+    [
+     "पर",
+     ""
+    ]
+   ],
+   "whisper": [
+    [
+     "8 बजकर",
+     "आठ बचकर"
+    ],
+    [
+     "पर",
+     ""
+    ]
+   ]
+  },
+  "drafted_by": "Sarvam 105B, reviewed by hand",
+  "prism": 0.9742,
+  "flags": [],
+  "audio": "audio/follow_time_08.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='डिनर 8:30 बजे परोसा जाएगा।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "follow_time_09",
+  "text": "फ्लाइट 4:40 बजे लैंड करेगी।",
+  "lang": "hi-IN",
+  "language": "Hindi",
+  "category": "clock times (follow-up)",
+  "auto": "both",
+  "takes": "",
+  "heard": false,
+  "result": "both",
+  "ear_note": "",
+  "saaras": "फ्लाइट चार बजकर चालीस मिनट लैंड करेगी।",
+  "whisper": "फ्लाइट चार बच कर 40 मिनिट लैंड करेगी.",
+  "differs": {
+   "saaras": [
+    [
+     "पर",
+     ""
+    ]
+   ],
+   "whisper": [
+    [
+     "4 बजकर",
+     "चार बच कर"
+    ],
+    [
+     "पर",
+     ""
+    ]
+   ]
+  },
+  "drafted_by": "Sarvam 105B, reviewed by hand",
+  "prism": 0.9719,
+  "flags": [
+   "clipping"
+  ],
+  "audio": "audio/follow_time_09.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='फ्लाइट 4:40 बजे लैंड करेगी।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "follow_time_10",
+  "text": "ट्रेन 6:15 बजे यहाँ से जाएगी।",
+  "lang": "hi-IN",
+  "language": "Hindi",
+  "category": "clock times (follow-up)",
+  "auto": "both",
+  "takes": "",
+  "heard": false,
+  "result": "both",
+  "ear_note": "",
+  "saaras": "ट्रेन छह बजकर पंद्रह मिनट यहाँ से जाएगी।",
+  "whisper": "ट्रेन 6 बच कर 15 मिनिट यहां से जाएगी.",
+  "differs": {
+   "saaras": [
+    [
+     "पर",
+     ""
+    ]
+   ],
+   "whisper": [
+    [
+     "बजकर",
+     "बच कर"
+    ],
+    [
+     "पर",
+     ""
+    ]
+   ]
+  },
+  "drafted_by": "Sarvam 105B, reviewed by hand",
+  "prism": 0.9721,
+  "flags": [],
+  "audio": "audio/follow_time_10.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='ट्रेन 6:15 बजे यहाँ से जाएगी।',\n    language_code='hi-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "multi_bn_01",
+  "text": "আপনার অর্ডার আগামীকাল পৌঁছে যাবে।",
+  "lang": "bn-IN",
+  "language": "Bengali",
+  "category": "more languages",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "আপনার অর্ডার আগামীকাল পৌঁছে যাবে।",
+  "whisper": "",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9756,
+  "flags": [],
+  "audio": "audio/multi_bn_01.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='আপনার অর্ডার আগামীকাল পৌঁছে যাবে।',\n    language_code='bn-IN',\n    speaker='roopa_bn_conversational',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "multi_bn_02",
+  "text": "বাস সকাল 10টায় ছাড়বে।",
+  "lang": "bn-IN",
+  "language": "Bengali",
+  "category": "more languages",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "বাস সকাল দশটায় ছাড়বে।",
+  "whisper": "",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.97,
+  "flags": [],
+  "audio": "audio/multi_bn_02.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='বাস সকাল 10টায় ছাড়বে।',\n    language_code='bn-IN',\n    speaker='roopa_bn_conversational',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "multi_gu_01",
+  "text": "તમારો ઓર્ડર આવતીકાલે પહોંચી જશે.",
+  "lang": "gu-IN",
+  "language": "Gujarati",
+  "category": "more languages",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "તમારો ઓર્ડર આવતીકાલે પહોંચી જશે",
+  "whisper": "",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9725,
+  "flags": [],
+  "audio": "audio/multi_gu_01.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='તમારો ઓર્ડર આવતીકાલે પહોંચી જશે.',\n    language_code='gu-IN',\n    speaker='bhavik_gu_conversation',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "multi_gu_02",
+  "text": "બસ સવારે 10 વાગ્યે ઉપડશે.",
+  "lang": "gu-IN",
+  "language": "Gujarati",
+  "category": "more languages",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "બસ સવારે દસ વાગ્યે ઉપડશે",
+  "whisper": "",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9748,
+  "flags": [],
+  "audio": "audio/multi_gu_02.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='બસ સવારે 10 વાગ્યે ઉપડશે.',\n    language_code='gu-IN',\n    speaker='bhavik_gu_conversation',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "multi_mr_01",
+  "text": "तुमची ऑर्डर उद्या पोहोचेल.",
+  "lang": "mr-IN",
+  "language": "Marathi",
+  "category": "more languages",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "तुमची ऑर्डर उद्या पोहोचेल",
+  "whisper": "",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.972,
+  "flags": [],
+  "audio": "audio/multi_mr_01.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='तुमची ऑर्डर उद्या पोहोचेल.',\n    language_code='mr-IN',\n    speaker='ishita_mr_conversational',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "multi_mr_02",
+  "text": "बस सकाळी 10 वाजता सुटेल.",
+  "lang": "mr-IN",
+  "language": "Marathi",
+  "category": "more languages",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "बस सकाळी दहा वाजता सुटेल",
+  "whisper": "",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9737,
+  "flags": [],
+  "audio": "audio/multi_mr_02.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='बस सकाळी 10 वाजता सुटेल.',\n    language_code='mr-IN',\n    speaker='ishita_mr_conversational',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "multi_pa_01",
+  "text": "ਤੁਹਾਡਾ ਆਰਡਰ ਕੱਲ੍ਹ ਪਹੁੰਚ ਜਾਵੇਗਾ।",
+  "lang": "pa-IN",
+  "language": "Punjabi",
+  "category": "more languages",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "ਤੁਹਾਡਾ ਆਰਡਰ ਕੱਲ੍ਹ ਪਹੁੰਚ ਜਾਵੇਗਾ",
+  "whisper": "",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.976,
+  "flags": [],
+  "audio": "audio/multi_pa_01.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='ਤੁਹਾਡਾ ਆਰਡਰ ਕੱਲ੍ਹ ਪਹੁੰਚ ਜਾਵੇਗਾ।',\n    language_code='pa-IN',\n    speaker='anand_pa_conversation',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "multi_pa_02",
+  "text": "ਬੱਸ ਸਵੇਰੇ 10 ਵਜੇ ਚੱਲੇਗੀ।",
+  "lang": "pa-IN",
+  "language": "Punjabi",
+  "category": "more languages",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "ਬੱਸ ਸਵੇਰੇ ਦਸ ਵਜੇ ਚੱਲੇਗੀ",
+  "whisper": "",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9757,
+  "flags": [
+   "clipping"
+  ],
+  "audio": "audio/multi_pa_02.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='ਬੱਸ ਸਵੇਰੇ 10 ਵਜੇ ਚੱਲੇਗੀ।',\n    language_code='pa-IN',\n    speaker='anand_pa_conversation',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "multi_ta_01",
+  "text": "உங்கள் ஆர்டர் நாளை வந்து சேரும்.",
+  "lang": "ta-IN",
+  "language": "Tamil",
+  "category": "more languages",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "உங்கள் ஆர்டர் நாளை வந்து சேரும்",
+  "whisper": "",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.972,
+  "flags": [],
+  "audio": "audio/multi_ta_01.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='உங்கள் ஆர்டர் நாளை வந்து சேரும்.',\n    language_code='ta-IN',\n    speaker='gokul_ta_narration',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "multi_ta_02",
+  "text": "பேருந்து காலை 10 மணிக்கு புறப்படும்.",
+  "lang": "ta-IN",
+  "language": "Tamil",
+  "category": "more languages",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "பேருந்து காலை பத்து மணிக்கு புறப்படும்",
+  "whisper": "",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9718,
+  "flags": [],
+  "audio": "audio/multi_ta_02.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='பேருந்து காலை 10 மணிக்கு புறப்படும்.',\n    language_code='ta-IN',\n    speaker='gokul_ta_narration',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "multi_te_01",
+  "text": "మీ ఆర్డర్ రేపు వస్తుంది.",
+  "lang": "te-IN",
+  "language": "Telugu",
+  "category": "more languages",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "మీ ఆర్డర్ రేపు వస్తుంది",
+  "whisper": "",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9742,
+  "flags": [],
+  "audio": "audio/multi_te_01.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='మీ ఆర్డర్ రేపు వస్తుంది.',\n    language_code='te-IN',\n    speaker='kavitha_te_conversation',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "multi_te_02",
+  "text": "బస్సు ఉదయం 10 గంటలకు బయలుదేరుతుంది.",
+  "lang": "te-IN",
+  "language": "Telugu",
+  "category": "more languages",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "బస్సు ఉదయం పది గంటలకు బయలుదేరుతుంది",
+  "whisper": "",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9749,
+  "flags": [],
+  "audio": "audio/multi_te_02.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='బస్సు ఉదయం 10 గంటలకు బయలుదేరుతుంది.',\n    language_code='te-IN',\n    speaker='kavitha_te_conversation',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "multi_kn_01",
+  "text": "ನಿಮ್ಮ ಆರ್ಡರ್ ನಾಳೆ ತಲುಪುತ್ತದೆ.",
+  "lang": "kn-IN",
+  "language": "Kannada",
+  "category": "more languages",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "ನಿಮ್ಮ ಆರ್ಡರ್ ನಾಳೆ ತಲುಪುತ್ತದೆ",
+  "whisper": "",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9773,
+  "flags": [],
+  "audio": "audio/multi_kn_01.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='ನಿಮ್ಮ ಆರ್ಡರ್ ನಾಳೆ ತಲುಪುತ್ತದೆ.',\n    language_code='kn-IN',\n    speaker='chaitra_kn_conversation',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "multi_kn_02",
+  "text": "ಬಸ್ ಬೆಳಿಗ್ಗೆ 10 ಗಂಟೆಗೆ ಹೊರಡುತ್ತದೆ.",
+  "lang": "kn-IN",
+  "language": "Kannada",
+  "category": "more languages",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "ಬಸ್ ಬೆಳಿಗ್ಗೆ ಹತ್ತು ಗಂಟೆಗೆ ಹೊರಡುತ್ತದೆ",
+  "whisper": "",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9749,
+  "flags": [],
+  "audio": "audio/multi_kn_02.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='ಬಸ್ ಬೆಳಿಗ್ಗೆ 10 ಗಂಟೆಗೆ ಹೊರಡುತ್ತದೆ.',\n    language_code='kn-IN',\n    speaker='chaitra_kn_conversation',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "multi_ml_01",
+  "text": "നിങ്ങളുടെ ഓർഡർ നാളെ എത്തും.",
+  "lang": "ml-IN",
+  "language": "Malayalam",
+  "category": "more languages",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "നിങ്ങളുടെ ഓർഡർ നാളെ എത്തും",
+  "whisper": "",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9752,
+  "flags": [],
+  "audio": "audio/multi_ml_01.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='നിങ്ങളുടെ ഓർഡർ നാളെ എത്തും.',\n    language_code='ml-IN',\n    speaker='anagha_ml_companion',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "multi_ml_02",
+  "text": "ബസ് രാവിലെ 10 മണിക്ക് പുറപ്പെടും.",
+  "lang": "ml-IN",
+  "language": "Malayalam",
+  "category": "more languages",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "ബസ് രാവിലെ പത്ത് മണിക്ക് പുറപ്പെടും",
+  "whisper": "",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.974,
+  "flags": [],
+  "audio": "audio/multi_ml_02.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='ബസ് രാവിലെ 10 മണിക്ക് പുറപ്പെടും.',\n    language_code='ml-IN',\n    speaker='anagha_ml_companion',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "multi_od_01",
+  "text": "ଆପଣଙ୍କ ଅର୍ଡର ଆସନ୍ତାକାଲି ପହଞ୍ଚିବ।",
+  "lang": "od-IN",
+  "language": "Odia",
+  "category": "more languages",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "ଆପଣଙ୍କ ଅର୍ଡ଼ର୍ ଆସନ୍ତାକାଲି ପହଞ୍ଚିବ",
+  "whisper": "",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9762,
+  "flags": [
+   "clipping"
+  ],
+  "audio": "audio/multi_od_01.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='ଆପଣଙ୍କ ଅର୍ଡର ଆସନ୍ତାକାଲି ପହଞ୍ଚିବ।',\n    language_code='od-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ },
+ {
+  "id": "multi_od_02",
+  "text": "ବସ ସକାଳ 10ଟାରେ ଛାଡ଼ିବ।",
+  "lang": "od-IN",
+  "language": "Odia",
+  "category": "more languages",
+  "auto": "pass",
+  "takes": "",
+  "heard": false,
+  "result": "pass",
+  "ear_note": "",
+  "saaras": "ବସ୍ ସକାଳ ଦଶଟାରେ ଛାଡ଼ିବ",
+  "whisper": "",
+  "differs": {},
+  "drafted_by": "",
+  "prism": 0.9722,
+  "flags": [],
+  "audio": "audio/multi_od_02.mp3",
+  "repro": "client.text_to_speech.convert(\n    model=\"bulbul:v4-flash\",\n    text='ବସ ସକାଳ 10ଟାରେ ଛାଡ଼ିବ।',\n    language_code='od-IN',\n    speaker='aparna_hi_customer',\n    speech_sample_rate=24000,\n    output_audio_codec='wav',\n    enable_preprocessing=True,\n)"
+ }
+]
