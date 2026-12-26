@@ -17,16 +17,23 @@
     <h2 id="h-fail">Problems confirmed by ear</h2>
     <div id="confirmed"></div>
   </section>
+  <section aria-labelledby="h-emotion">
+    <h2 id="h-emotion">Does Sarvam's latest TTS model follow emotion tags?</h2>
+    <p id="emotion-summary"></p>
+    <div id="emotions"></div>
+    <p class="note">One take each, one listener. Over 200 more clips are waiting for a blind listening test and will be added after it.</p>
+  </section>
   <section aria-labelledby="h-count">
     <h2 id="h-count">Results so far</h2>
     <p id="summary"></p>
-    <div class="scroll"><table id="counts"><thead><tr><th>Category</th><th>Clips</th><th>Pass</th><th>One listener differs</th><th>Both differ</th></tr></thead><tbody></tbody></table></div>
-    <p class="note">One take per prompt with one voice per language, so these are counts and not a ranking. A mismatch is only a suspicion until someone has listened.</p>
+    <div class="scroll"><table id="counts"><thead><tr><th>Model</th><th>Category</th><th>Clips</th><th>Pass</th><th>One listener differs</th><th>Both differ</th></tr></thead><tbody></tbody></table></div>
+    <p class="note">One take per prompt with one voice per language, so these are counts and not a ranking of the models. Flash runs with text preprocessing on, as in Sarvam's examples. A mismatch is only a suspicion until someone has listened.</p>
   </section>
   <section aria-labelledby="h-all">
     <h2 id="h-all">Every clip</h2>
     <form id="filters" class="filters">
       <label>Search <input type="search" name="q" autocomplete="off"></label>
+      <label>Model <select name="model"><option value="">All</option></select></label>
       <label>Language <select name="language"><option value="">All</option></select></label>
       <label>Category <select name="category"><option value="">All</option></select></label>
       <label>Result <select name="result"><option value="">All</option></select></label>
@@ -37,7 +44,7 @@
   <section aria-labelledby="h-how">
     <h2 id="h-how">How each clip is checked</h2>
     <ol>
-      <li><b>Bulbul v4 Flash</b> speaks the prompt.</li>
+      <li><b>Bulbul v4 Flash</b> or <b>Sarvam's latest TTS model</b> speaks the prompt.</li>
       <li><b>Saaras v4</b> writes down what it hears. For Hindi and English, <b>Whisper turbo</b> does the same separately.</li>
       <li>Both transcripts are compared with the prompt. Reviewed spellings and valid ways to read a number count as correct.</li>
       <li><b>Sarvam Prism</b> gives the probability that the meaning survived.</li>

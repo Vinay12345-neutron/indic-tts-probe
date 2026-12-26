@@ -1,0 +1,63 @@
+{
+  "emotion": [
+    "happy",
+    "sad",
+    "angry",
+    "whisper",
+    "shout"
+  ],
+  "sound": [
+    "LAUGH",
+    "SIGH"
+  ],
+  "questions": {
+    "Emotion": [
+      "happy",
+      "sad",
+      "angry",
+      "whisper",
+      "shout",
+      "neutral",
+      "unsure"
+    ],
+    "Laugh": [
+      "present",
+      "absent"
+    ],
+    "Sigh": [
+      "present",
+      "absent"
+    ],
+    "Note (optional)": null
+  },
+  "sentence_questions": {
+    "Sentence 1": [
+      "happy",
+      "sad",
+      "angry",
+      "whisper",
+      "shout",
+      "neutral",
+      "unsure"
+    ],
+    "Sentence 2": [
+      "happy",
+      "sad",
+      "angry",
+      "whisper",
+      "shout",
+      "neutral",
+      "unsure"
+    ],
+    "Sentence 3": [
+      "happy",
+      "sad",
+      "angry",
+      "whisper",
+      "shout",
+      "neutral",
+      "unsure"
+    ],
+    "Note (optional)": null
+  }
+}

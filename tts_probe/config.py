@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parent.parent
 AUDIO = ROOT / "audio"
 RESULTS = ROOT / "raw_results"
 EQUIVALENTS = ROOT / "data" / "equivalents.json"
-TAGS_FILE = ROOT / "private" / "tags.json"  # optional; only needed for tagged prompts
+TAGS_FILE = ROOT / "data" / "tags.json"
 
 load_dotenv(ROOT / ".env")
 
@@ -30,6 +30,8 @@ VOICES = {
     "ta-IN": "gokul_ta_narration",
     "te-IN": "kavitha_te_conversation",
 }
+# The usual Malayalam voice did not work with the latest model, so it borrows another.
+MODEL_VOICES = {("latest", "ml-IN"): "aparna_hi_customer"}
 # Whisper turbo is only used where it is a credible second opinion.
 WHISPER_LANGUAGES = {"hi-IN", "en-IN"}
 SAMPLE_RATE = 24000

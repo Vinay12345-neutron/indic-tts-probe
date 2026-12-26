@@ -1,0 +1,5 @@
+{"id": "exp_hing_happy_01", "suite": "expressive", "language_code": "hi-IN", "mix": "hinglish", "tag": "happy", "tag_type": "emotion", "text": "<happy>अरे वाह! मेरा order आज ही आ गया!", "spoken_checks": []}
+{"id": "exp_en_sad_01", "suite": "expressive", "language_code": "en-IN", "mix": "english", "tag": "sad", "tag_type": "emotion", "text": "<sad>I waited all evening, but nobody came.", "spoken_checks": []}
+{"id": "exp_en_whisper_01", "suite": "expressive", "language_code": "en-IN", "mix": "english", "tag": "whisper", "tag_type": "emotion", "text": "<whisper>Stay quiet. The baby just fell asleep.", "spoken_checks": []}
+{"id": "exp_hi_shout_01", "suite": "expressive", "language_code": "hi-IN", "mix": "hindi", "tag": "shout", "tag_type": "emotion", "text": "<shout>रुको! आगे रास्ता बंद है!", "spoken_checks": []}
+{"id": "exp_en_laugh_01", "suite": "expressive", "language_code": "en-IN", "mix": "english", "tag": "laugh", "tag_type": "sound", "text": "[LAUGH] You should have seen his face.", "spoken_checks": []}

@@ -17,7 +17,7 @@ def request_settings(clip):
     return {
         "text": clip["text"],
         "language_code": language,
-        "speaker": config.VOICES[language],
+        "speaker": config.MODEL_VOICES.get((clip["model"], language), config.VOICES[language]),
         "speech_sample_rate": config.SAMPLE_RATE,
         "output_audio_codec": "wav",
         **config.EXTRA_SETTINGS.get(clip["model"], {}),

@@ -18,3 +18,5 @@ input,select{font:inherit;color:var(--fg);background:var(--card);border:1px soli
 .scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{text-align:right;padding:.4rem .6rem;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}th:first-child,td:first-child{text-align:left}
 .note{color:var(--soft);font-size:.93rem;max-width:46rem}
 @media(max-width:34rem){dl{grid-template-columns:1fr}dd{margin-bottom:.4rem}}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:.4rem 1.2rem}
+#counts th:nth-child(2),#counts td:nth-child(2){text-align:left}

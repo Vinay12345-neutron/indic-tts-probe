@@ -5,18 +5,28 @@ in Hindi, Indian English and Hinglish.
 
 Built for the Sarvam AI Year-End Hackathon (Beta Testers track), 25–30 December 2026.
 
-**[Hear the results](https://vinay12345-neutron.github.io/indic-tts-probe/)**: every Bulbul v4 Flash
-clip, playable, with what each listener heard.
+**[Hear the results](https://vinay12345-neutron.github.io/indic-tts-probe/)**: playable clips from
+**Sarvam's latest TTS model** (limited early access) and **Bulbul v4 Flash**, with what each listener heard.
 
-**Status: day 2.** 40 pronunciation prompts in Hindi, Indian English and Hinglish, plus a small check
-of nine more Indian languages. More listening, the findings and a video are still to come.
+**Status: day 2.** Both models have spoken 40 pronunciation prompts in Hindi, Indian English and
+Hinglish, 10 follow-up sentences, and a small check of nine more Indian languages. The full blind
+listening test, the findings and a video are still to come.
 
-**First finding (Bulbul v4 Flash).** Clock times with minutes are reworded, but the new form is
-unfinished. "7:45 बजे" is spoken as "सात बजकर पैंतालीस मिनट", a form that needs "पर" after it in these
-sentences, and the voice does not add it. The meaning stays clear, so this is a minor grammar slip, but a consistent one: it was confirmed by ear
-in 10 of 10 sentences with minutes. Both times on the hour, such as "9:00 बजे", were read as written.
-Three other clips that both listeners flagged sounded correct to a person, which is why the ear check
-has the final say.
+## Findings so far
+
+**Clock times, both models.** Times with minutes are reworded, but the new form is unfinished.
+"7:45 बजे" is spoken as "सात बजकर पैंतालीस मिनट", a form that needs "पर" after it in these sentences,
+and the voice does not add it. The meaning stays clear, so this is a minor grammar slip, but a
+consistent one. Both listeners flagged it in all 10 sentences with minutes, on both models. By ear it
+is confirmed in 10 of 10 Flash clips, and in the 1 clip from the latest model heard so far. Times on
+the hour, such as "9:00 बजे", were read as written.
+
+**Emotion tags, Sarvam's latest TTS model.** In a blind pilot, the requested emotion or sound was heard
+in 5 of 5 tagged clips (happy, sad, whisper, shout and laugh; one take each). One untagged line also
+sounded happy, because its words are cheerful, so the full test uses neutral wording.
+
+**The listeners can be wrong too.** Three Flash clips that both listeners flagged sounded correct to a
+person, which is why the ear check has the final say.
 
 ## Why
 
@@ -98,7 +108,8 @@ All voices are AI-generated.
 
 ## Updating the site
 
-`python scripts/export_public.py` rebuilds `site/` from saved Flash results. It never exports other models.
+`python scripts/export_public.py` rebuilds `site/` from saved results.
+The early-access model appears only as "Sarvam's latest TTS model".
 It needs the packages in `requirements-whisper.txt`.
 
 ## Contributing
