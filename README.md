@@ -8,8 +8,11 @@ Built for the Sarvam AI Year-End Hackathon (Beta Testers track), 25–30 Decembe
 **[Hear the results](https://vinay12345-neutron.github.io/indic-tts-probe/)**: playable clips from
 **Sarvam's latest TTS model** (limited early access) and **Bulbul v4 Flash**, with what each listener heard.
 
-**Status: day 2.** Both models have spoken 40 pronunciation prompts in Hindi, Indian English and
-Hinglish, 10 follow-up sentences, and a small check of nine more Indian languages. The full blind
+**Languages tested (11):** Hindi, Indian English, Bengali, Gujarati, Kannada, Malayalam, Marathi, Odia,
+Punjabi, Tamil and Telugu, plus Hindi-English mixes (Hinglish).
+
+**Status: day 3.** Both models have spoken 40 pronunciation prompts in Hindi, Indian English and
+Hinglish, 10 follow-up sentences, 16 tests of a fix, and a small check of nine more Indian languages. The full blind
 listening test, the findings and a video are still to come.
 
 ## Findings so far
@@ -17,9 +20,17 @@ listening test, the findings and a video are still to come.
 **Clock times, both models.** Times with minutes are reworded, but the new form is unfinished.
 "7:45 बजे" is spoken as "सात बजकर पैंतालीस मिनट", a form that needs "पर" after it in these sentences,
 and the voice does not add it. The meaning stays clear, so this is a minor grammar slip, but a
-consistent one. Both listeners flagged it in all 10 sentences with minutes, on both models. By ear it
+consistent one. Saaras heard the "पर" missing in all 60 clips with minutes (10 sentences, 3 takes,
+2 models), and Whisper agrees on every one it has checked. By ear it
 is confirmed in 10 of 10 Flash clips, and in the 1 clip from the latest model heard so far. Times on
 the hour, such as "9:00 बजे", were read as written.
+
+**The fix.** Type "7:05 पर" instead of "7:05 बजे", or write the time in words with "पर". Saaras heard the
+full, correct time in 32 of 32 clips written this way (8 sentences, 2 fixes, 2 models, one take each).
+
+**Speed.** With HTTP streaming, a 109-character English prompt started playing after a median of 0.16 s
+on Bulbul v4 Flash and 0.14 s on Sarvam's latest TTS model. Whole clips over REST took 0.80 s and 1.01 s.
+That is 25 runs per model and method, from one home connection on 27 December 2026.
 
 **Emotion tags, Sarvam's latest TTS model.** In a blind pilot, the requested emotion or sound was heard
 in 5 of 5 tagged clips (happy, sad, whisper, shout and laugh; one take each). One untagged line also
@@ -73,6 +84,8 @@ python -m tts_probe run                 # generate, transcribe and score
 python -m tts_probe run --no-whisper    # without a GPU
 python -m tts_probe run --prompts data/multilingual.jsonl   # nine more languages
 python -m tts_probe run --prompts data/followups.jsonl      # follow-up tests
+python -m tts_probe run --prompts data/workarounds.jsonl    # two ways to fix clock times
+python -m tts_probe.latency --dry-run   # speed test; remove --dry-run to run it
 python -m tts_probe draft --like pron_hing_num_04 --mistake '"पर" is missing after "मिनट"'
 python -m tts_probe report              # score saved results again, without API calls
 python -m unittest discover -s tests -t .
@@ -100,7 +113,7 @@ All voices are AI-generated.
 
 ## Limits
 
-- One voice per language and one take per prompt so far, so the results are counts, not rankings.
+- One voice per language and one to three takes per prompt so far, so the results are counts, not rankings.
 - One person does the listening.
 - The nine extra languages have two prompts each, are heard only by Saaras, and have not been reviewed
   by native speakers.

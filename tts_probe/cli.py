@@ -130,6 +130,37 @@ def compare(plan):
         print(f"{tag} ({len(rows)} pairs): " + ", ".join(f"{k} {v:+.2f}" for k, v in middle.items()))
 
 
+def fade(plan):
+    """How sentences 2 and 3 differ from the tagged first one, with and without a closing tag."""
+    clips = [c for c in plan if c["prompt"].get("group") in ("fade", "close") and "saaras" in saved(c)]
+    todo = [c for c in clips if "words" not in saved(c)]
+    client = config.client() if todo else None
+    for clip in todo:
+        wav, out = synth.paths(clip)
+        words = listen.word_times(client, wav, clip["prompt"]["language_code"])
+        synth.write_json(out, saved(clip) | {"words": words})
+    changes = {}
+    for clip in clips:
+        samples, rate = audio.read(synth.paths(clip)[0])
+        words, source = saved(clip)["words"], clip["plain"].split()
+        if len(words) == len(source):  # Saaras can leave out full stops, so use the prompt's own
+            words = [w | {"text": text} for w, text in zip(words, source)]
+        parts = [audio.features(samples[int(start * rate):int(end * rate)], rate, text)
+                 for text, start, end in audio.sentences(words)]
+        name = f"{clip['prompt']['id']} take {clip['take']}"
+        if len(parts) != len(audio.sentences([{"text": w, "start": 0, "end": 0} for w in source])):
+            print(f"skipped {name}: the transcript splits into {len(parts)} sentences")
+            continue
+        for number, part in enumerate(parts[1:], 2):
+            changes.setdefault((clip["prompt"]["tag"], clip["prompt"]["group"], number), []).append(
+                audio.compare(part, parts[0]))
+    for (tag, group, number), rows in sorted(changes.items()):
+        keys = sorted({k for row in rows for k in row})
+        middle = {k: median(row[k] for row in rows if k in row) for k in keys}
+        print(f"{tag} {group}, sentence {number} minus 1 ({len(rows)} clips): "
+              + ", ".join(f"{k} {v:+.2f}" for k, v in middle.items()))
+
+
 WORD_QUESTIONS = {"Every word correct?": ["yes", "no", "unsure"], "What was wrong (optional)": None}
 
 
@@ -152,7 +183,7 @@ def listening_page(args, plan, tags):
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(prog="tts_probe")
-    parser.add_argument("command", choices=["run", "draft", "report", "compare", "label"])
+    parser.add_argument("command", choices=["run", "draft", "report", "compare", "fade", "label"])
     parser.add_argument("--prompts", nargs="+", type=Path,
                         default=[config.ROOT / "data" / "pronunciation.jsonl"])
     parser.add_argument("--models", nargs="+", default=["flash"], choices=["flash", "latest"])
@@ -190,5 +221,7 @@ def main():
         listening_page(args, plan, tags)
     elif args.command == "compare":
         compare(plan)
+    elif args.command == "fade":
+        fade(plan)
     else:
         report(plan)

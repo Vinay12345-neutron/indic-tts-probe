@@ -23,6 +23,11 @@ class Audio(unittest.TestCase):
         self.assertAlmostEqual(change["pitch_semitones"], 12, delta=0.5)
         self.assertAlmostEqual(change["loudness_db"], 6, delta=0.3)
 
+    def test_sentences(self):
+        words = [{"text": w, "start": i, "end": i + 0.5} for i, w in enumerate("काम हुआ। It is done.".split())]
+        self.assertEqual(audio.sentences(words), [("काम हुआ।", 0, 1.5), ("It is done.", 2, 4.5)])
+        self.assertEqual(audio.sentences([]), [])
+
     def test_defects(self):
         self.assertEqual(audio.measure(np.zeros(RATE), RATE, "a")["flags"], ["no sound"])
         gap = np.concatenate([self.tone(200), np.zeros(RATE), self.tone(200), np.zeros(2400)])

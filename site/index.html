@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Indic TTS Probe</title>
 <meta name="description" content="Hear where Indian-language text-to-speech says something other than what was typed.">
-<link rel="stylesheet" href="style.css?v=b615d13d38">
+<link rel="stylesheet" href="style.css?v=99473fafe7">
 </head>
 <body>
 <header class="top">
@@ -16,6 +16,11 @@
   <section aria-labelledby="h-fail">
     <h2 id="h-fail">Problems confirmed by ear</h2>
     <div id="confirmed"></div>
+    <div id="fix" hidden>
+      <h3>How to avoid it</h3>
+      <p id="fix-summary"></p>
+      <div id="fix-pair"></div>
+    </div>
   </section>
   <section aria-labelledby="h-emotion">
     <h2 id="h-emotion">Does Sarvam's latest TTS model follow emotion tags?</h2>
@@ -28,6 +33,12 @@
     <p id="summary"></p>
     <div class="scroll"><table id="counts"><thead><tr><th>Model</th><th>Category</th><th>Clips</th><th>Pass</th><th>One listener differs</th><th>Both differ</th></tr></thead><tbody></tbody></table></div>
     <p class="note">One take per prompt with one voice per language, so these are counts and not a ranking of the models. Flash runs with text preprocessing on, as in Sarvam's examples. A mismatch is only a suspicion until someone has listened.</p>
+  </section>
+  <section aria-labelledby="h-speed" id="speed" hidden>
+    <h2 id="h-speed">How fast is it?</h2>
+    <p id="speed-summary"></p>
+    <div class="scroll"><table id="speeds"><thead><tr><th>Model</th><th>Method</th><th>First audio, median</th><th>Whole clip, median</th><th>Middle half</th><th>Fastest to slowest</th></tr></thead><tbody></tbody></table></div>
+    <p class="note" id="speed-note"></p>
   </section>
   <section aria-labelledby="h-all">
     <h2 id="h-all">Every clip</h2>
@@ -55,6 +66,6 @@
   </section>
 </main>
 <footer><a href="https://github.com/Vinay12345-neutron/indic-tts-probe">Code and setup on GitHub</a></footer>
-<script src="app.js?v=b615d13d38"></script>
+<script src="app.js?v=99473fafe7"></script>
 </body>
 </html>

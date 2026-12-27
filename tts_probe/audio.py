@@ -71,6 +71,19 @@ def features(samples, rate, text):
     }
 
 
+def sentences(words):
+    """Group timed words into (text, start, end), ending a sentence at . ? ! or the danda."""
+    groups, current = [], []
+    for word in words:
+        current.append(word)
+        if word["text"].rstrip("\"'”’").endswith((".", "?", "!", "।")):
+            groups.append(current)
+            current = []
+    if current:
+        groups.append(current)
+    return [(" ".join(w["text"] for w in g), g[0]["start"], g[-1]["end"]) for g in groups]
+
+
 def compare(tagged, untagged):
     """How a tagged clip differs from its untagged twin. Supports an ear check; proves nothing."""
     change = {k: round(tagged[k] - untagged[k], 3)

@@ -20,6 +20,18 @@ def saaras(client, wav, language_code):
     return {"transcript": response.transcript, "request_id": response.request_id}
 
 
+def word_times(client, wav, language_code):
+    """When each word was spoken, used to split a clip into its sentences."""
+    def call():
+        with wav.open("rb") as f:
+            return client.speech_to_text.transcribe(
+                file=(wav.name, f, "audio/wav"), model="saaras:v4", mode="verbatim",
+                language_code=language_code, timestamp_granularity="word",
+                request_options={"timeout_in_seconds": 90, "max_retries": 0})
+
+    return [{"text": w.text, "start": w.start, "end": w.end} for w in with_retries(call).words or []]
+
+
 def prism(client, source, transcript):
     response = with_retries(lambda: client.decisions.create(
         model="sarvam-prism",

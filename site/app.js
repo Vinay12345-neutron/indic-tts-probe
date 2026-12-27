@@ -51,7 +51,40 @@ function emotionCard(e) {
     el("div", { className: "pair" }, half("With the tag", e.tagged), half("Without the tag", e.untagged)));
 }
 
-function start({ clips, emotions }) {
+function showFix(clips) {
+  const fixes = clips.filter(c => ["time with पर", "time written in words"].includes(c.category));
+  const find = text => clips.find(c => c.text === text && c.model !== "Bulbul v4 Flash");
+  const before = find("दुकान 7:05 बजे बंद हो जाएगी।"), after = find("दुकान 7:05 पर बंद हो जाएगी।");
+  if (!before || !after) return;
+  document.getElementById("fix-summary").textContent = "Type “7:05 पर” instead of “7:05 बजे”, or write the time in words with “पर”. " +
+    `Saaras heard the full, correct time in ${fixes.filter(c => !c.differs.saaras).length} of ${fixes.length} clips written this way, across both models.`;
+  const half = c => {
+    const audio = el("audio", { controls: true, preload: "none", src: c.audio });
+    audio.setAttribute("aria-label", "Clip: " + c.text);
+    return el("div", {}, el("p", {}, el("b", { textContent: c.text, lang: "hi-IN" })),
+      el("p", { className: "meta" }, el("span", { textContent: "Saaras heard: " }), el("span", { textContent: c.saaras, lang: "hi-IN" })), audio);
+  };
+  document.getElementById("fix-pair").append(el("article", { className: "clip" }, el("div", { className: "pair" }, half(before), half(after))));
+  document.getElementById("fix").hidden = false;
+}
+
+function showSpeed(speed) {
+  const s = n => n.toFixed(2) + " s";
+  for (const r of speed.results)
+    document.querySelector("#speeds tbody").append(el("tr", {}, ...[r.model, r.transport === "rest" ? "REST" : "HTTP streaming",
+      r.first_audio_s ? s(r.first_audio_s.median) : "not applicable", s(r.total_s.median), r.total_s.iqr.map(s).join(" to "),
+      r.total_s.range.map(s).join(" to ")].map(v => el("td", { textContent: v }))));
+  const firsts = speed.results.filter(r => r.first_audio_s).map(r => `${s(r.first_audio_s.median)} on ${r.model}`);
+  document.getElementById("speed-summary").textContent = `With streaming, audio starts after a median of ${firsts.join(" and ")}.`;
+  document.getElementById("speed-note").textContent = `One ${speed.characters}-character English prompt, ${speed.results[0].runs} runs per row, ` +
+    `taking turns, on ${speed.date}. Measured from one home connection in India; opening a connection took ${speed.round_trip_ms} ms (median, not subtracted). ` +
+    "Results will differ on other networks and at other times.";
+  document.getElementById("speed").hidden = false;
+}
+
+function start({ clips, emotions, latency }) {
+  if (latency) showSpeed(latency);
+  showFix(clips);
   const all = clips.filter(c => c.result === "confirmed");
   const firsts = [...new Set(all.map(c => c.model))].map(m => all.find(c => c.model === m));
   const confirmed = [...firsts, ...all.filter(c => !firsts.includes(c))].slice(0, 3);

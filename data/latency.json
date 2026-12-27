@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-27",
+  "text": "Your order has been packed and will reach you tomorrow morning. Please keep your phone with you for the call.",
+  "characters": 109,
+  "codec": "wav",
+  "sample_rate": 24000,
+  "round_trip_ms": 36,
+  "results": [
+    {
+      "model": "flash",
+      "transport": "rest",
+      "runs": 25,
+      "total_s": {
+        "median": 0.8,
+        "iqr": [
+          0.77,
+          0.89
+        ],
+        "range": [
+          0.7,
+          2.3
+        ]
+      }
+    },
+    {
+      "model": "latest",
+      "transport": "rest",
+      "runs": 25,
+      "total_s": {
+        "median": 1.01,
+        "iqr": [
+          0.97,
+          1.05
+        ],
+        "range": [
+          0.89,
+          2.37
+        ]
+      }
+    },
+    {
+      "model": "flash",
+      "transport": "stream",
+      "runs": 25,
+      "total_s": {
+        "median": 0.73,
+        "iqr": [
+          0.7,
+          0.76
+        ],
+        "range": [
+          0.64,
+          1.71
+        ]
+      },
+      "first_audio_s": {
+        "median": 0.16,
+        "iqr": [
+          0.14,
+          0.17
+        ],
+        "range": [
+          0.12,
+          1.1
+        ]
+      }
+    },
+    {
+      "model": "latest",
+      "transport": "stream",
+      "runs": 25,
+      "total_s": {
+        "median": 0.64,
+        "iqr": [
+          0.61,
+          0.69
+        ],
+        "range": [
+          0.57,
+          0.86
+        ]
+      },
+      "first_audio_s": {
+        "median": 0.14,
+        "iqr": [
+          0.12,
+          0.15
+        ],
+        "range": [
+          0.11,
+          0.26
+        ]
+      }
+    }
+  ]
+}
