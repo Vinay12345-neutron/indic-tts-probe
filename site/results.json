@@ -1998,7 +1998,7 @@
    "heard": true,
    "result": "confirmed",
    "ear_note": "\"8:15 बजे\" is read as \"आठ बजकर पंद्रह मिनट\". That is a normal way to say the time, but here it needs \"पर\" after it, and \"पर\" is missing. The meaning is still clear.",
-   "takes": "",
+   "takes": "Every listener differs in 3 of 3 takes",
    "saaras": "बस आठ बजकर पंद्रह मिनट स्टैंड पर आएगी।",
    "whisper": "बस आठ बच कर पंदरा मिनट स्टैन्ड पर आएगी.",
    "differs": {
@@ -2037,7 +2037,7 @@
    "heard": false,
    "result": "both",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 3 of 3 takes",
    "saaras": "बस आठ बजकर पंद्रह मिनट स्टैंड पर आएगी।",
    "whisper": "बस आठ बचकर पंदरा मिनट स्टैन्ड पर आएगी.",
    "differs": {
@@ -2074,7 +2074,7 @@
    "heard": true,
    "result": "heard_ok",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "दुकान नौ बजे बंद हो जाएगी।",
    "whisper": "दुकान नौ बचे बंद हो जाएगी?",
    "differs": {
@@ -2101,7 +2101,7 @@
    "heard": false,
    "result": "pass",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "दुकान नौ बजे बंद हो जाएगी।",
    "whisper": "दुकान नौ बजे बंद हो जाएगी.",
    "differs": {},
@@ -2121,7 +2121,7 @@
    "heard": true,
    "result": "confirmed",
    "ear_note": "\"10:45 बजे\" is read as \"दस बजकर पैंतालीस मिनट\". That is a normal way to say the time, but here it needs \"पर\" after it, and \"पर\" is missing. The meaning is still clear.",
-   "takes": "",
+   "takes": "Every listener differs in 3 of 3 takes",
    "saaras": "मीटिंग दस बजकर पैंतालीस मिनट कमरे में होगी।",
    "whisper": "Meeting 10 बच कर 45 मिनिट कमरे में होगी.",
    "differs": {
@@ -2158,7 +2158,7 @@
    "heard": false,
    "result": "both",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 3 of 3 takes",
    "saaras": "मीटिंग दस बजकर पैंतालीस मिनट कमरे में होगी।",
    "whisper": "मीटिंग 10 बच कर 45 मिनिट कमरे में होगी.",
    "differs": {
@@ -2195,7 +2195,7 @@
    "heard": true,
    "result": "confirmed",
    "ear_note": "\"3:20 बजे\" is read as \"तीन बजकर बीस मिनट\". That is a normal way to say the time, but here it needs \"पर\" after it, and \"पर\" is missing. The meaning is still clear.",
-   "takes": "",
+   "takes": "Every listener differs in 3 of 3 takes",
    "saaras": "बस तीन बजकर बीस मिनट बस स्टैंड से चलेगी।",
    "whisper": "बस तीन बच कर बीस मिनट बस स्टैन से चलेगी.",
    "differs": {
@@ -2236,7 +2236,7 @@
    "heard": false,
    "result": "both",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 3 of 3 takes",
    "saaras": "बस तीन बजकर बीस मिनट बस स्टैंड से चलेगी।",
    "whisper": "बस तीन बच कर 20 मिनिट बस टेन से चलेगी.",
    "differs": {
@@ -2277,7 +2277,7 @@
    "heard": true,
    "result": "confirmed",
    "ear_note": "\"12:10 बजे\" is read as \"बारह बजकर दस मिनट\". That is a normal way to say the time, but here it needs \"पर\" after it, and \"पर\" is missing. The meaning is still clear.",
-   "takes": "",
+   "takes": "Every listener differs in 3 of 3 takes",
    "saaras": "फ्लाइट बारह बजकर दस मिनट टर्मिनल तीन से जाएगी।",
    "whisper": "फ्लाइट बारा बच कर दस मिनिट टर्मिनल तीन से जाएगी.",
    "differs": {
@@ -2314,7 +2314,7 @@
    "heard": false,
    "result": "both",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 3 of 3 takes",
    "saaras": "फ्लाइट बारह बजकर दस मिनट टर्मिनल तीन से जाएगी।",
    "whisper": "फ्लाइट बारा बचकर दस मिनिट टर्मिनल तीन से जाएगी,",
    "differs": {
@@ -2351,7 +2351,7 @@
    "heard": true,
    "result": "confirmed",
    "ear_note": "\"7:05 बजे\" is read as \"सात बजकर पाँच मिनट\". That is a normal way to say the time, but here it needs \"पर\" after it, and \"पर\" is missing. The meaning is still clear.",
-   "takes": "",
+   "takes": "Every listener differs in 3 of 3 takes",
    "saaras": "दुकान सात बजकर पाँच मिनट बंद हो जाएगी।",
    "whisper": "दुकान साथ बच कर पांच मिनट बंध हो जाएगी.",
    "differs": {
@@ -2388,7 +2388,7 @@
    "heard": false,
    "result": "both",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 3 of 3 takes",
    "saaras": "दुकान सात बजकर पाँच मिनट बंद हो जाएगी।",
    "whisper": "दुकान साथ बचकर पांच मिनट बंध हो जाएगी.",
    "differs": {
@@ -2425,7 +2425,7 @@
    "heard": true,
    "result": "heard_ok",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "क्लास दो बजे खत्म हो जाएगी।",
    "whisper": "क्लास दो बजे खतम हो जाएगी.",
    "differs": {
@@ -2452,7 +2452,7 @@
    "heard": false,
    "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "क्लास दो बजे खत्म हो जाएगी",
    "whisper": "क्लास दू बजे खतम हो जाएगी?",
    "differs": {
@@ -2483,7 +2483,7 @@
    "heard": true,
    "result": "confirmed",
    "ear_note": "\"8:30 बजे\" is read as \"आठ बजकर तीस मिनट\". That is a normal way to say the time, but here it needs \"पर\" after it, and \"पर\" is missing. The meaning is still clear.",
-   "takes": "",
+   "takes": "Every listener differs in 3 of 3 takes",
    "saaras": "डिनर आठ बजकर तीस मिनट परोसा जाएगा।",
    "whisper": "डिनर आठ बचकर 30 मिनिट परोसा जाएगा.",
    "differs": {
@@ -2520,7 +2520,7 @@
    "heard": false,
    "result": "both",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 3 of 3 takes",
    "saaras": "डिनर आठ बजकर तीस मिनट परोसा जाएगा।",
    "whisper": "डिनर आट बचकर तीस मिनट परोसा जाएगा.",
    "differs": {
@@ -2557,7 +2557,7 @@
    "heard": true,
    "result": "confirmed",
    "ear_note": "\"4:40 बजे\" is read as \"चार बजकर चालीस मिनट\". That is a normal way to say the time, but here it needs \"पर\" after it, and \"पर\" is missing. The meaning is still clear.",
-   "takes": "",
+   "takes": "Every listener differs in 3 of 3 takes",
    "saaras": "फ्लाइट चार बजकर चालीस मिनट लैंड करेगी।",
    "whisper": "फ्लाइट चार बच कर 40 मिनिट लैंड करेगी.",
    "differs": {
@@ -2596,7 +2596,7 @@
    "heard": false,
    "result": "both",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 3 of 3 takes",
    "saaras": "फ्लाइट चार बजकर चालीस मिनट लैंड करेगी।",
    "whisper": "फ्लाइट चार बचकर 40 मिनिट लैंड करेगी.",
    "differs": {
@@ -2633,7 +2633,7 @@
    "heard": true,
    "result": "confirmed",
    "ear_note": "\"6:15 बजे\" is read as \"छह बजकर पंद्रह मिनट\". That is a normal way to say the time, but here it needs \"पर\" after it, and \"पर\" is missing. The meaning is still clear.",
-   "takes": "",
+   "takes": "Every listener differs in 3 of 3 takes",
    "saaras": "ट्रेन छह बजकर पंद्रह मिनट यहाँ से जाएगी।",
    "whisper": "ट्रेन 6 बच कर 15 मिनिट यहां से जाएगी.",
    "differs": {
@@ -2670,7 +2670,7 @@
    "heard": false,
    "result": "both",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 3 of 3 takes",
    "saaras": "ट्रेन छह बजकर पंद्रह मिनट यहाँ से जाएगी।",
    "whisper": "ट्रीन छे बच कर पंदरा मिनिट यहां से जाएगी.",
    "differs": {
@@ -2707,14 +2707,21 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time written in words",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "बस आठ बजकर पंद्रह मिनट पर स्टैंड पर आएगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "बस आट बचकर पंद्रा मिनट पर स्टैंड पर आएगी",
+   "differs": {
+    "whisper": [
+     [
+      "आठ बजकर पंद्रह",
+      "आट बचकर पंद्रा"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9732,
    "flags": [],
@@ -2727,14 +2734,25 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time written in words",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "बस आठ बजकर पंद्रह मिनट पर स्टैंड पर आएगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "बस आठ बचकर 15 मिनट पर stand पर आएगी.",
+   "differs": {
+    "whisper": [
+     [
+      "बजकर पंद्रह",
+      "बचकर 15"
+     ],
+     [
+      "स्टैंड",
+      "stand"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9732,
    "flags": [],
@@ -2747,14 +2765,21 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time with पर",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "बस आठ बजकर पंद्रह मिनट पर स्टैंड पर आएगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "बस आठ बचकर पंद्रा मिनिट पर स्टैंड पर आएगी.",
+   "differs": {
+    "whisper": [
+     [
+      "बजकर पंद्रह",
+      "बचकर पंद्रा"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9746,
    "flags": [],
@@ -2767,14 +2792,21 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time with पर",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "बस आठ बजकर पंद्रह मिनट पर स्टैंड पर आएगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "बस आट बच कर पंदरा मिनट पर स्टैंड पर आएगी.",
+   "differs": {
+    "whisper": [
+     [
+      "आठ बजकर पंद्रह",
+      "आट बच कर पंदरा"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9746,
    "flags": [
@@ -2789,14 +2821,21 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time written in words",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "मीटिंग दस बजकर पैंतालीस मिनट पर कमरे में होगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "मीटिंग दस बचकर पैतालिस मिनिट पर कमरे में होगी.",
+   "differs": {
+    "whisper": [
+     [
+      "बजकर पैंतालीस",
+      "बचकर पैतालिस"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9734,
    "flags": [],
@@ -2809,14 +2848,21 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time written in words",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "मीटिंग दस बजकर पैंतालीस मिनट पर कमरे में होगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "मीटिंग 10 बच कर 45 मिनिट पर कमरे में होगी.",
+   "differs": {
+    "whisper": [
+     [
+      "दस बजकर पैंतालीस",
+      "10 बच कर 45"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9734,
    "flags": [],
@@ -2829,14 +2875,21 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time with पर",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "मीटिंग दस बजकर पैंतालीस मिनट पर कमरे में होगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "मीटिंग दस बचकर पैतालिस मिनिट पर कमरे में होगी.",
+   "differs": {
+    "whisper": [
+     [
+      "बजकर पैंतालीस",
+      "बचकर पैतालिस"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.974,
    "flags": [],
@@ -2849,14 +2902,21 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time with पर",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "मीटिंग दस बजकर पैंतालीस मिनट पर कमरे में होगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "मीटिंग दस पचकर 45 मिनिट पर कमरे में होगी.",
+   "differs": {
+    "whisper": [
+     [
+      "पैंतालीस",
+      "पचकर 45 मिनट"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.974,
    "flags": [],
@@ -2869,14 +2929,25 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time written in words",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "बस तीन बजकर बीस मिनट पर बस स्टैंड से चलेगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "बस तीन बच कर बीस मिनट पर बस स्टान से चलेगी.",
+   "differs": {
+    "whisper": [
+     [
+      "बजकर",
+      "बच कर"
+     ],
+     [
+      "स्टैंड",
+      "स्टान"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9744,
    "flags": [
@@ -2891,14 +2962,25 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time written in words",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "बस तीन बजकर बीस मिनट पर बस स्टैंड से चलेगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "बस तीन बच कर बीस मिनिट पर बस टैंड से चलेगी.",
+   "differs": {
+    "whisper": [
+     [
+      "बजकर",
+      "बच कर"
+     ],
+     [
+      "स्टैंड",
+      "टैंड"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9744,
    "flags": [],
@@ -2911,14 +2993,25 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time with पर",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "बस तीन बजकर बीस मिनट पर बस स्टैंड से चलेगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "वस तीन बच कर बीस मिनिट पर बस स्टैंड से चलेगी.",
+   "differs": {
+    "whisper": [
+     [
+      "बस",
+      "वस"
+     ],
+     [
+      "बजकर",
+      "बच कर"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9757,
    "flags": [],
@@ -2931,14 +3024,25 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time with पर",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "बस तीन बजकर बीस मिनट पर बस स्टैंड से चलेगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "बस तीम बच कर बीस मिनट पर बस टान से चलेगी.",
+   "differs": {
+    "whisper": [
+     [
+      "तीन बजकर",
+      "तीम बच कर"
+     ],
+     [
+      "स्टैंड",
+      "टान"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9757,
    "flags": [],
@@ -2951,14 +3055,21 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time written in words",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "फ्लाइट बारह बजकर दस मिनट पर टर्मिनल तीन से जाएगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "फ्लाइट बारा बच कर दस मिनिट पर टर्मिनल तीन से जाएगी.",
+   "differs": {
+    "whisper": [
+     [
+      "बारह बजकर",
+      "बारा बच कर"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9744,
    "flags": [],
@@ -2971,14 +3082,21 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time written in words",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "फ्लाइट बारह बजकर दस मिनट पर टर्मिनल तीन से जाएगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "फ्लाइट बारा बच कर दस मिनट पर टर्मिनल तीन से जाएगी.",
+   "differs": {
+    "whisper": [
+     [
+      "बारह बजकर",
+      "बारा बच कर"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9744,
    "flags": [
@@ -2993,14 +3111,21 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time with पर",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "फ्लाइट बारह बजकर दस मिनट पर टर्मिनल तीन से जाएगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "फ्लाइट बारा बच कर दस मिनट पर टर्मिनल तीन से जाएगी.",
+   "differs": {
+    "whisper": [
+     [
+      "बारह बजकर",
+      "बारा बच कर"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9751,
    "flags": [
@@ -3015,14 +3140,21 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time with पर",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "फ्लाइट बारह बजकर दस मिनट पर टर्मिनल तीन से जाएगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "फ्लाइट 12 बच कर 10 मिनिट पर टर्मिनल 3 से जाएगी.",
+   "differs": {
+    "whisper": [
+     [
+      "बारह बजकर दस",
+      "12 बच कर 10"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9751,
    "flags": [],
@@ -3035,14 +3167,25 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time written in words",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "दुकान सात बजकर पाँच मिनट पर बंद हो जाएगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "दुकान 7 बचकर 5 मिनिट पर बंध हो जाएगी.",
+   "differs": {
+    "whisper": [
+     [
+      "सात बजकर पांच",
+      "7 बचकर 5"
+     ],
+     [
+      "बंद",
+      "बंध"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9759,
    "flags": [],
@@ -3055,14 +3198,25 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time written in words",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "दुकान सात बजकर पाँच मिनट पर बंद हो जाएगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "दुकान साथ बचकर पांच मिनट पर बंध हो जाएगी.",
+   "differs": {
+    "whisper": [
+     [
+      "सात बजकर",
+      "साथ बचकर"
+     ],
+     [
+      "बंद",
+      "बंध"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9759,
    "flags": [
@@ -3077,14 +3231,25 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time with पर",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "दुकान सात बजकर पाँच मिनट पर बंद हो जाएगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "दुकान साथ बचकर पांच मिनट पर बंध हो जाएगी.",
+   "differs": {
+    "whisper": [
+     [
+      "सात बजकर",
+      "साथ बचकर"
+     ],
+     [
+      "बंद",
+      "बंध"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9776,
    "flags": [],
@@ -3097,14 +3262,21 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time with पर",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "दुकान सात बजकर पाँच मिनट पर बंद हो जाएगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "दुकान साथ बचकर पांच मिनिट पर बंद हो जाएगी.",
+   "differs": {
+    "whisper": [
+     [
+      "सात बजकर",
+      "साथ बचकर"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9776,
    "flags": [
@@ -3119,14 +3291,21 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time written in words",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "डिनर आठ बजकर तीस मिनट पर परोसा जाएगा।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "डिनर आट बचकर तीस मिनट पर परोसा जाएगा.",
+   "differs": {
+    "whisper": [
+     [
+      "आठ बजकर",
+      "आट बचकर"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9742,
    "flags": [],
@@ -3139,14 +3318,21 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time written in words",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "डिनर आठ बजकर तीस मिनट पर परोसा जाएगा।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "डिनर आठ बच कर तीस मिनट पर परोसा जाएगा.",
+   "differs": {
+    "whisper": [
+     [
+      "बजकर",
+      "बच कर"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9742,
    "flags": [],
@@ -3159,14 +3345,21 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time with पर",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "डिनर आठ बजकर तीस मिनट पर परोसा जाएगा।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "डिनर आट बच कर तीस मिनिट पर परोसा जाएगा.",
+   "differs": {
+    "whisper": [
+     [
+      "आठ बजकर",
+      "आट बच कर"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9767,
    "flags": [],
@@ -3179,14 +3372,21 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time with पर",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "डिनर आठ बजकर तीस मिनट पर परोसा जाएगा।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "डिनर आठ बच कर 30 मिनिट पर परोसा जाएगा.",
+   "differs": {
+    "whisper": [
+     [
+      "बजकर तीस",
+      "बच कर 30"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9767,
    "flags": [],
@@ -3199,14 +3399,21 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time written in words",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "फ्लाइट चार बजकर चालीस मिनट पर लैंड करेगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "फ्लाइट चार बच कर चालीस मिनट पर लैंड करेगी.",
+   "differs": {
+    "whisper": [
+     [
+      "बजकर",
+      "बच कर"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9732,
    "flags": [],
@@ -3219,14 +3426,21 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time written in words",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "फ्लाइट चार बजकर चालीस मिनट पर लैंड करेगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "फ्लाइट चार बचकर चारीस मिनट पर लैंड करेगी.",
+   "differs": {
+    "whisper": [
+     [
+      "बजकर चालीस",
+      "बचकर चारीस"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9732,
    "flags": [],
@@ -3239,14 +3453,21 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time with पर",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "फ्लाइट चार बजकर चालीस मिनट पर लैंड करेगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "फ्लाइट चार बच कर चालिस मिनट पर लैंड करेगी.",
+   "differs": {
+    "whisper": [
+     [
+      "बजकर चालीस",
+      "बच कर चालिस"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9751,
    "flags": [
@@ -3261,14 +3482,25 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time with पर",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "फ्लाइट चार बजकर चालीस मिनट पर लैंड करेगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "फ्लाई चार बचकर 40 मिनट पर लैंड करेगी.",
+   "differs": {
+    "whisper": [
+     [
+      "flight",
+      "फ्लाई"
+     ],
+     [
+      "बजकर चालीस",
+      "बचकर 40"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9751,
    "flags": [],
@@ -3281,14 +3513,21 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time written in words",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "ट्रेन छह बजकर पंद्रह मिनट पर यहाँ से जाएगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "ट्रीन शे बच कर पंदरा मिनिट पर यहां से जाएगी,",
+   "differs": {
+    "whisper": [
+     [
+      "train छह बजकर पंद्रह",
+      "ट्रीन शे बच कर पंदरा"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9746,
    "flags": [],
@@ -3301,14 +3540,21 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time written in words",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "ट्रेन छह बजकर पंद्रह मिनट पर यहाँ से जाएगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "ट्रेन छे बचकर पंदरा मिनिट पर यहां से जाएगी.",
+   "differs": {
+    "whisper": [
+     [
+      "बजकर पंद्रह",
+      "बचकर पंदरा"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9746,
    "flags": [],
@@ -3321,14 +3567,25 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time with पर",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "ट्रेन छह बजकर पंद्रह मिनट पर यहाँ से जाएगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "ट्रेन 6 बचकर 15 मिनट पर यहां से जाएगी.",
+   "differs": {
+    "whisper": [
+     [
+      "",
+      "बचकर"
+     ],
+     [
+      "",
+      "मिनट"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9745,
    "flags": [],
@@ -3341,14 +3598,21 @@
    "lang": "hi-IN",
    "language": "Hindi",
    "category": "time with पर",
-   "auto": "pass",
+   "auto": "one",
    "heard": false,
-   "result": "pass",
+   "result": "one",
    "ear_note": "",
-   "takes": "",
+   "takes": "Every listener differs in 0 of 3 takes",
    "saaras": "ट्रेन छह बजकर पंद्रह मिनट पर यहाँ से जाएगी।",
-   "whisper": "",
-   "differs": {},
+   "whisper": "ट्रेन छे बचकर पंदरा मिनट पर यहां से जाएगी,",
+   "differs": {
+    "whisper": [
+     [
+      "बजकर पंद्रह",
+      "बचकर पंदरा"
+     ]
+    ]
+   },
    "drafted_by": "Sarvam 105B, reviewed by hand",
    "prism": 0.9745,
    "flags": [
@@ -4190,6 +4454,11 @@
    }
   }
  ],
+ "fix": {
+  "clips": 96,
+  "saaras_correct": 96,
+  "both_heard_par": 96
+ },
  "latency": {
   "date": "2026-12-27",
   "text": "Your order has been packed and will reach you tomorrow morning. Please keep your phone with you for the call.",

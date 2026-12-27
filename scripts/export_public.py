@@ -85,6 +85,18 @@ def word_rows(ears, wanted):
     return rows
 
 
+def fix_counts():
+    """Across every take of the fixed sentences: correct for Saaras, and "पर" heard by both."""
+    tags, table = prompts.load_tags(), score.load_equivalents()
+    plan = prompts.clips(prompts.load([ROOT / "data" / "workarounds.jsonl"], tags), list(MODEL_NAMES), 3, tags)
+    records = [(c, cli.saved(c)) for c in plan]
+    done = [(c, r) for c, r in records if "saaras" in r and "whisper" in r]
+    return {"clips": len(done),
+            "saaras_correct": sum(cli.judge(c, r, table)[0]["saaras"]["match"] for c, r in done),
+            "both_heard_par": sum(all(re.search(r"मिनि?ट पर(?=\s|$)", r[who]["transcript"])
+                                      for who in ("saaras", "whisper")) for _, r in done)}
+
+
 def emotion_rows(ears, wanted):
     """Only clips that have been judged blind are exported, so the listening test is not spoiled."""
     tags, rows = prompts.load_tags(), {}
@@ -113,7 +125,8 @@ def main():
     ears = json.loads((ROOT / "data" / "ear_checks.json").read_text(encoding="utf-8"))
     (ROOT / "site" / "audio").mkdir(parents=True, exist_ok=True)
     wanted = set()
-    data = {"clips": word_rows(ears, wanted), "emotions": emotion_rows(ears, wanted)}
+    data = {"clips": word_rows(ears, wanted), "emotions": emotion_rows(ears, wanted),
+            "fix": fix_counts()}
     speed = ROOT / "data" / "latency.json"
     if speed.exists():
         data["latency"] = json.loads(speed.read_text(encoding="utf-8"))

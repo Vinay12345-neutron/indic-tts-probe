@@ -51,13 +51,13 @@ function emotionCard(e) {
     el("div", { className: "pair" }, half("With the tag", e.tagged), half("Without the tag", e.untagged)));
 }
 
-function showFix(clips) {
-  const fixes = clips.filter(c => ["time with पर", "time written in words"].includes(c.category));
+function showFix(clips, fix) {
   const find = text => clips.find(c => c.text === text && c.model !== "Bulbul v4 Flash");
   const before = find("दुकान 7:05 बजे बंद हो जाएगी।"), after = find("दुकान 7:05 पर बंद हो जाएगी।");
   if (!before || !after) return;
   document.getElementById("fix-summary").textContent = "Type “7:05 पर” instead of “7:05 बजे”, or write the time in words with “पर”. " +
-    `Saaras heard the full, correct time in ${fixes.filter(c => !c.differs.saaras).length} of ${fixes.length} clips written this way, across both models.`;
+    `Both listeners heard the “पर” in ${fix.both_heard_par} of ${fix.clips} clips written this way, across both models. ` +
+    "Whisper still counts as differing on them, because it spells “बजकर” as “बच कर”.";
   const half = c => {
     const audio = el("audio", { controls: true, preload: "none", src: c.audio });
     audio.setAttribute("aria-label", "Clip: " + c.text);
@@ -82,9 +82,9 @@ function showSpeed(speed) {
   document.getElementById("speed").hidden = false;
 }
 
-function start({ clips, emotions, latency }) {
+function start({ clips, emotions, latency, fix }) {
   if (latency) showSpeed(latency);
-  showFix(clips);
+  showFix(clips, fix);
   const all = clips.filter(c => c.result === "confirmed");
   const firsts = [...new Set(all.map(c => c.model))].map(m => all.find(c => c.model === m));
   const confirmed = [...firsts, ...all.filter(c => !firsts.includes(c))].slice(0, 3);

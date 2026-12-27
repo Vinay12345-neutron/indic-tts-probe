@@ -21,12 +21,13 @@ listening test, the findings and a video are still to come.
 "7:45 बजे" is spoken as "सात बजकर पैंतालीस मिनट", a form that needs "पर" after it in these sentences,
 and the voice does not add it. The meaning stays clear, so this is a minor grammar slip, but a
 consistent one. Saaras heard the "पर" missing in all 60 clips with minutes (10 sentences, 3 takes,
-2 models), and Whisper agrees on every one it has checked. By ear it
+2 models), and Whisper did not hear it in any of them either. By ear it
 is confirmed in 10 of 10 Flash clips, and in the 1 clip from the latest model heard so far. Times on
 the hour, such as "9:00 बजे", were read as written.
 
-**The fix.** Type "7:05 पर" instead of "7:05 बजे", or write the time in words with "पर". Saaras heard the
-full, correct time in 32 of 32 clips written this way (8 sentences, 2 fixes, 2 models, one take each).
+**The fix.** Type "7:05 पर" instead of "7:05 बजे", or write the time in words with "पर". Both
+listeners heard the "पर" in 96 of 96 clips written this way (8 sentences, 2 fixes, 2 models, 3 takes).
+Whisper still counts as differing on them, because it spells "बजकर" as "बच कर".
 
 **Speed.** With HTTP streaming, a 109-character English prompt started playing after a median of 0.16 s
 on Bulbul v4 Flash and 0.14 s on Sarvam's latest TTS model. Whole clips over REST took 0.80 s and 1.01 s.
